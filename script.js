@@ -641,7 +641,7 @@
   // --------------------------------------------------------------------------
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener("click", async () => {
-      const email = copyEmailBtn.dataset.copy || "alexcruz.edits@example.com";
+      const email = copyEmailBtn.dataset.copy || "renz.cadua.edits@example.com";
       const ok = await copyText(email);
       if (ok) {
         const original = copyEmailBtn.textContent;
@@ -705,7 +705,7 @@
       }
 
       const endpoint = (contactForm.dataset.formEndpoint || "").trim();
-      const recipient = (contactForm.dataset.recipientEmail || "alexcruz.edits@example.com").trim();
+      const recipient = (contactForm.dataset.recipientEmail || "renz.cadua.edits@example.com").trim();
       const submitBtn = document.getElementById("form-submit-btn");
 
       // Option 1: Static Form Endpoint (e.g. Formspree) is configured
