@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Brand and Product Promo Ad Placeholder Thumbnail">
+  <defs>
+    <linearGradient id="pr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090a0e"/>
+      <stop offset="55%" stop-color="#14151e"/>
+      <stop offset="100%" stop-color="#08090c"/>
+    </linearGradient>
+    <radialGradient id="pr-spot" cx="50%" cy="45%" r="44%">
+      <stop offset="0%" stop-color="#f2a93b" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#f2a93b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090a0e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pr-monolith" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b3142"/>
+      <stop offset="50%" stop-color="#171b26"/>
+      <stop offset="100%" stop-color="#0e1017"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#pr-bg)"/>
+  <rect width="1280" height="720" fill="url(#pr-spot)"/>
+
+  <!-- Perspective Studio Floor Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.2">
+    <line x1="640" y1="450" x2="80" y2="720"/>
+    <line x1="640" y1="450" x2="360" y2="720"/>
+    <line x1="640" y1="450" x2="920" y2="720"/>
+    <line x1="640" y1="450" x2="1200" y2="720"/>
+    <line x1="180" y1="530" x2="1100" y2="530"/>
+    <line x1="60" y1="610" x2="1220" y2="610"/>
+  </g>
+
+  <!-- Stylized Product Hero Podium & Monolith -->
+  <ellipse cx="640" cy="495" rx="220" ry="38" fill="#f2a93b" fill-opacity="0.14" stroke="#f2a93b" stroke-opacity="0.4"/>
+  <g transform="translate(530 170)">
+    <rect width="220" height="310" rx="26" fill="url(#pr-monolith)" stroke="#f2a93b" stroke-opacity="0.7" stroke-width="2.5"/>
+    <circle cx="110" cy="135" r="56" fill="#0b0d13" stroke="#f2a93b" stroke-width="3"/>
+    <circle cx="110" cy="135" r="24" fill="#f2a93b" fill-opacity="0.85"/>
+    <rect x="46" y="230" width="128" height="12" rx="6" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="68" y="256" width="84" height="8" rx="4" fill="#f2a93b" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Motion Graphics Callout Lines -->
+  <g stroke="#f2a93b" stroke-width="2" fill="none" opacity="0.75">
+    <polyline points="495,260 410,200 250,200"/>
+    <circle cx="250" cy="200" r="5" fill="#f2a93b"/>
+    <polyline points="785,340 870,390 1030,390"/>
+    <circle cx="1030" cy="390" r="5" fill="#f2a93b"/>
+  </g>
+</svg>

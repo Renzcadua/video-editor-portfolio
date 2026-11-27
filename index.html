@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================================
+       EDIT HERE: Page Title & Meta Description (Shows in browser tab & search)
+       ========================================================================= -->
+  <title>[SAMPLE] Alex Cruz — Video Editor Portfolio</title>
+  <meta
+    name="description"
+    content="[SAMPLE] Portfolio of Alex Cruz — Video Editor. Cutting raw footage into scroll-stopping stories across short-form reels, YouTube, and brand commercials."
+  />
+
+  <!-- Relative paths ensure 100% compatibility with GitHub Pages subpaths -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard & screen-reader accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle cinema grain & ambient glow backdrop -->
+  <div class="studio-backdrop" aria-hidden="true"></div>
+
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- EDIT HERE: Brand / Editor Logo & Name -->
+      <a href="#hero" class="brand" aria-label="Alex Cruz Video Editor Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <rect x="2" y="4" width="24" height="20" rx="5" stroke="currentColor" stroke-width="2" />
+            <polygon points="11,9.5 19.5,14 11,18.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">
+            <span class="sample-pill" title="Sample placeholder text">[SAMPLE]</span>
+            Alex Cruz
+          </span>
+          <span class="brand-role">Video Editor</span>
+        </span>
+      </a>
+
+      <!-- Mobile menu toggle -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#clips" class="nav-link">Showreel &amp; Clips</a></li>
+          <li><a href="#tools" class="nav-link">Services &amp; Tools</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         HERO SECTION
+         EDIT HERE: Update availability badge, headline, tagline, intro, and Showreel
+         ======================================================================= -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>[SAMPLE] Available for Freelance &amp; Monthly Retainers</span>
+          </div>
+
+          <p class="hero-kicker mono">[SAMPLE] Alex Cruz — Video Editor</p>
+
+          <h1 class="hero-title">
+            <span class="sample-tag">[SAMPLE]</span>
+            Cutting raw footage into
+            <span class="text-accent">scroll-stopping</span> stories.
+          </h1>
+
+          <p class="hero-intro">
+            [SAMPLE] Narrative pacing, sharp motion typography, cinema-grade color, and tactile
+            sound design. Built to hold attention from frame one across Reels, YouTube, and brand
+            campaigns.
+          </p>
+
+          <div class="hero-actions">
+            <!-- =================================================================
+                 EDIT HERE (Showreel):
+                 To link your real showreel:
+                 - For YouTube/Vimeo: change data-video-type="embed" and put URL in data-video-src
+                 - For small local .mp4 (<15MB): change data-video-type="mp4" and put ./assets/your-reel.mp4
+                 ================================================================= -->
+            <button
+              type="button"
+              class="btn btn-primary js-video-trigger"
+              data-clip-title="[SAMPLE] 2026 Master Showreel"
+              data-clip-category="Showreel"
+              data-clip-duration="1:15"
+              data-clip-aspect="16:9"
+              data-clip-role="Story Assembly, Rhythm Cuts, Color Grade &amp; Sound Design"
+              data-video-type="demo"
+              data-video-src=""
+              data-demo-mode="showreel"
+            >
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
+              </svg>
+              <span>Watch Showreel</span>
+            </button>
+
+            <a href="#clips" class="btn btn-secondary">
+              <span>View Sample Clips</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- EDIT HERE: Quick highlight stats -->
+          <dl class="hero-metrics" aria-label="Sample studio highlights">
+            <div class="metric-item">
+              <dt>Turnaround</dt>
+              <dd class="mono">[SAMPLE] 24–72 hrs</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Workflow</dt>
+              <dd class="mono">4K / Log / ProRes</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Formats</dt>
+              <dd class="mono">9:16 &bull; 16:9 &bull; 2.39:1</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Featured Showreel Studio Monitor Card -->
+        <div class="hero-showcase">
+          <div class="showreel-monitor">
+            <div class="monitor-topbar mono">
+              <div class="monitor-rec">
+                <span class="rec-dot" aria-hidden="true"></span>
+                <span>PREVIEW</span>
+              </div>
+              <span class="monitor-filename">[SAMPLE] SHOWREEL_2026.MP4</span>
+              <span class="monitor-specs">4K &bull; 24 FPS</span>
+            </div>
+
+            <button
+              type="button"
+              class="monitor-screen js-video-trigger"
+              aria-label="Play sample showreel preview"
+              data-clip-title="[SAMPLE] 2026 Master Showreel"
+              data-clip-category="Showreel"
+              data-clip-duration="1:15"
+              data-clip-aspect="16:9"
+              data-clip-role="Story Assembly, Rhythm Cuts, Color Grade &amp; Sound Design"
+              data-video-type="demo"
+              data-video-src=""
+              data-demo-mode="showreel"
+            >
+              <!-- EDIT HERE: Swap ./assets/thumb-showreel.svg with your own thumbnail image -->
+              <img
+                src="./assets/thumb-showreel.svg"
+                alt="[SAMPLE] Showreel preview frame showing anamorphic framing and timeline tracks"
+                class="monitor-thumb"
+                width="1280"
+                height="720"
+              />
+              <div class="monitor-overlay">
+                <span class="play-ring" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                    <path d="M8 5.5v13l11-6.5-11-6.5Z" />
+                  </svg>
+                </span>
+                <span class="play-label mono">PLAY SHOWREEL // 01:15</span>
+              </div>
+            </button>
+
+            <!-- Studio NLE mini timeline decoration -->
+            <div class="monitor-timeline" aria-hidden="true">
+              <div class="timeline-ruler mono">
+                <span>00:00</span>
+                <span>00:25</span>
+                <span>00:50</span>
+                <span>01:15</span>
+              </div>
+              <div class="timeline-tracks">
+                <div class="track-row">
+                  <span class="track-label mono">V2</span>
+                  <div class="track-blocks">
+                    <span class="t-block t-amber" style="left: 6%; width: 22%;">Titles</span>
+                    <span class="t-block t-teal" style="left: 48%; width: 28%;">Motion</span>
+                  </div>
+                </div>
+                <div class="track-row">
+                  <span class="track-label mono">V1</span>
+                  <div class="track-blocks">
+                    <span class="t-block t-slate" style="left: 0%; width: 32%;">Hook Cuts</span>
+                    <span class="t-block t-slate" style="left: 34%; width: 38%;">Color Graded</span>
+                    <span class="t-block t-slate" style="left: 74%; width: 26%;">Finale</span>
+                  </div>
+                </div>
+                <div class="track-row">
+                  <span class="track-label mono">A1</span>
+                  <div class="track-blocks">
+                    <span class="t-block t-rose" style="left: 0%; width: 99%;">Beat-Synced SFX &amp; Mix (-14 LUFS)</span>
+                  </div>
+                </div>
+                <div class="timeline-playhead"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SAMPLE VIDEO CLIPS SHOWCASE
+         EDIT HERE: Replace thumbnails, titles, descriptions, and data-video-* attributes
+         ======================================================================= -->
+    <section class="section section-alt" id="clips">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-heading-group">
+            <p class="section-eyebrow mono">// 01. SELECTED CUTS [SAMPLE]</p>
+            <h2 class="section-title">Sample Video Clips Showcase</h2>
+            <p class="section-subtitle">
+              Click any project card to launch the interactive preview player. Swap in your own
+              YouTube, Vimeo, or lightweight local <code>.mp4</code> clips right inside
+              <code>index.html</code>.
+            </p>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="filter-bar" role="group" aria-label="Filter video clips by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              All <span class="filter-count mono" data-count="all">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="reels" aria-pressed="false">
+              Reels/TikTok <span class="filter-count mono" data-count="reels">1</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="youtube" aria-pressed="false">
+              YouTube <span class="filter-count mono" data-count="youtube">1</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="commercial" aria-pressed="false">
+              Commercial/Promo <span class="filter-count mono" data-count="commercial">1</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="cinematic" aria-pressed="false">
+              Cinematic <span class="filter-count mono" data-count="cinematic">1</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="clips-grid" id="clips-grid">
+          <!-- =================================================================
+               EDIT CLIP #1 HERE
+               - Swap thumbnail: src="./assets/your-thumb.jpg"
+               - Swap video: change data-video-type to "embed" (YouTube/Vimeo URL)
+                 or "mp4" (e.g. ./assets/clip1.mp4), then update data-video-src
+               ================================================================= -->
+          <article class="clip-card" data-category="reels">
+            <button
+              type="button"
+              class="clip-thumb-btn js-video-trigger"
+              aria-label="Preview High-Energy Short-Form Reel"
+              data-clip-title="[SAMPLE] High-Energy Short-Form Reel"
+              data-clip-category="Reels/TikTok"
+              data-clip-duration="0:35"
+              data-clip-aspect="9:16"
+              data-clip-role="Fast cuts, captions, sound effects"
+              data-video-type="demo"
+              data-video-src=""
+              data-demo-mode="reel"
+            >
+              <img
+                src="./assets/thumb-reel.svg"
+                alt="[SAMPLE] High-Energy Short-Form Reel thumbnail placeholder"
+                class="clip-thumb"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <div class="clip-badges-top">
+                <span class="badge-category">Reels/TikTok</span>
+                <span class="badge-aspect mono">9:16</span>
+              </div>
+              <span class="badge-duration mono">0:35</span>
+              <span class="clip-play-pill" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                  <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
+                </svg>
+                Preview
+              </span>
+            </button>
+
+            <div class="clip-body">
+              <div class="clip-meta-row mono">
+                <span>CLIP 01</span>
+                <span>0:35 &bull; VERTICAL</span>
+              </div>
+              <h3 class="clip-title">[SAMPLE] High-Energy Short-Form Reel</h3>
+              <p class="clip-role">Fast cuts, captions, sound effects</p>
+              <div class="clip-footer">
+                <span class="clip-stack mono">CapCut &bull; Premiere Pro</span>
+                <button
+                  type="button"
+                  class="clip-action-link js-video-trigger"
+                  data-clip-title="[SAMPLE] High-Energy Short-Form Reel"
+                  data-clip-category="Reels/TikTok"
+                  data-clip-duration="0:35"
+                  data-clip-aspect="9:16"
+                  data-clip-role="Fast cuts, captions, sound effects"
+                  data-video-type="demo"
+                  data-video-src=""
+                  data-demo-mode="reel"
+                >
+                  Watch Edit &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- =================================================================
+               EDIT CLIP #2 HERE
+               ================================================================= -->
+          <article class="clip-card" data-category="youtube">
+            <button
+              type="button"
+              class="clip-thumb-btn js-video-trigger"
+              aria-label="Preview YouTube Vlog / Talking-Head Edit"
+              data-clip-title="[SAMPLE] YouTube Vlog / Talking-Head Edit"
+              data-clip-category="YouTube"
+              data-clip-duration="8:20"
+              data-clip-aspect="16:9"
+              data-clip-role="Pacing, B-roll, audio cleanup"
+              data-video-type="demo"
+              data-video-src=""
+              data-demo-mode="vlog"
+            >
+              <img
+                src="./assets/thumb-vlog.svg"
+                alt="[SAMPLE] YouTube Vlog and Talking-Head Edit thumbnail placeholder"
+                class="clip-thumb"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <div class="clip-badges-top">
+                <span class="badge-category">YouTube</span>
+                <span class="badge-aspect mono">16:9</span>
+              </div>
+              <span class="badge-duration mono">8:20</span>
+              <span class="clip-play-pill" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                  <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
+                </svg>
+                Preview
+              </span>
+            </button>
+
+            <div class="clip-body">
+              <div class="clip-meta-row mono">
+                <span>CLIP 02</span>
+                <span>8:20 &bull; WIDESCREEN</span>
+              </div>
+              <h3 class="clip-title">[SAMPLE] YouTube Vlog / Talking-Head Edit</h3>
+              <p class="clip-role">Pacing, B-roll, audio cleanup</p>
+              <div class="clip-footer">
+                <span class="clip-stack mono">Premiere Pro &bull; Sound Mix</span>
+                <button
+                  type="button"
+                  class="clip-action-link js-video-trigger"
+                  data-clip-title="[SAMPLE] YouTube Vlog / Talking-Head Edit"
+                  data-clip-category="YouTube"
+                  data-clip-duration="8:20"
+                  data-clip-aspect="16:9"
+                  data-clip-role="Pacing, B-roll, audio cleanup"
+                  data-video-type="demo"
+                  data-video-src=""
+                  data-demo-mode="vlog"
+                >
+                  Watch Edit &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- =================================================================
+               EDIT CLIP #3 HERE
+               ================================================================= -->
+          <article class="clip-card" data-category="commercial">
+            <button
+              type="button"
+              class="clip-thumb-btn js-video-trigger"
+              aria-label="Preview Brand / Product Promo Ad"
+              data-clip-title="[SAMPLE] Brand / Product Promo Ad"
+              data-clip-category="Commercial/Promo"
+              data-clip-duration="1:00"
+              data-clip-aspect="16:9"
+              data-clip-role="Transitions, motion text, color grade"
+              data-video-type="demo"
+              data-video-src=""
+              data-demo-mode="promo"
+            >
+              <img
+                src="./assets/thumb-promo.svg"
+                alt="[SAMPLE] Brand and Product Promo Ad thumbnail placeholder"
+                class="clip-thumb"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <div class="clip-badges-top">
+                <span class="badge-category">Commercial/Promo</span>
+                <span class="badge-aspect mono">16:9</span>
+              </div>
+              <span class="badge-duration mono">1:00</span>
+              <span class="clip-play-pill" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                  <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
+                </svg>
+                Preview
+              </span>
+            </button>
+
+            <div class="clip-body">
+              <div class="clip-meta-row mono">
+                <span>CLIP 03</span>
+                <span>1:00 &bull; CAMPAIGN</span>
+              </div>
+              <h3 class="clip-title">[SAMPLE] Brand / Product Promo Ad</h3>
+              <p class="clip-role">Transitions, motion text, color grade</p>
+              <div class="clip-footer">
+                <span class="clip-stack mono">After Effects &bull; Resolve</span>
+                <button
+                  type="button"
+                  class="clip-action-link js-video-trigger"
+                  data-clip-title="[SAMPLE] Brand / Product Promo Ad"
+                  data-clip-category="Commercial/Promo"
+                  data-clip-duration="1:00"
+                  data-clip-aspect="16:9"
+                  data-clip-role="Transitions, motion text, color grade"
+                  data-video-type="demo"
+                  data-video-src=""
+                  data-demo-mode="promo"
+                >
+                  Watch Edit &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- =================================================================
+               EDIT CLIP #4 HERE
+               ================================================================= -->
+          <article class="clip-card" data-category="cinematic">
+            <button
+              type="button"
+              class="clip-thumb-btn js-video-trigger"
+              aria-label="Preview Cinematic Travel Sequence"
+              data-clip-title="[SAMPLE] Cinematic Travel Sequence"
+              data-clip-category="Cinematic"
+              data-clip-duration="1:45"
+              data-clip-aspect="16:9"
+              data-clip-role="Color grading &amp; ambient sound design"
+              data-video-type="demo"
+              data-video-src=""
+              data-demo-mode="travel"
+            >
+              <img
+                src="./assets/thumb-travel.svg"
+                alt="[SAMPLE] Cinematic Travel Sequence thumbnail placeholder"
+                class="clip-thumb"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <div class="clip-badges-top">
+                <span class="badge-category">Cinematic</span>
+                <span class="badge-aspect mono">16:9</span>
+              </div>
+              <span class="badge-duration mono">1:45</span>
+              <span class="clip-play-pill" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
+                  <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
+                </svg>
+                Preview
+              </span>
+            </button>
+
+            <div class="clip-body">
+              <div class="clip-meta-row mono">
+                <span>CLIP 04</span>
+                <span>1:45 &bull; FILM GRADE</span>
+              </div>
+              <h3 class="clip-title">[SAMPLE] Cinematic Travel Sequence</h3>
+              <p class="clip-role">Color grading &amp; ambient sound design</p>
+              <div class="clip-footer">
+                <span class="clip-stack mono">DaVinci Resolve &bull; SFX</span>
+                <button
+                  type="button"
+                  class="clip-action-link js-video-trigger"
+                  data-clip-title="[SAMPLE] Cinematic Travel Sequence"
+                  data-clip-category="Cinematic"
+                  data-clip-duration="1:45"
+                  data-clip-aspect="16:9"
+                  data-clip-role="Color grading &amp; ambient sound design"
+                  data-video-type="demo"
+                  data-video-src=""
+                  data-demo-mode="travel"
+                >
+                  Watch Edit &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="clips-empty hidden" id="clips-empty">
+          No clips match this category yet. Select <strong>All</strong> to view all sample edits.
+        </p>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         EDITING STYLE & TOOLS SECTION
+         EDIT HERE: Customize your editing services, software stack, and skill badges
+         ======================================================================= -->
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-header section-header-stacked">
+          <p class="section-eyebrow mono">// 02. CRAFT &amp; TOOLKIT [SAMPLE]</p>
+          <h2 class="section-title">Editing Style &amp; Software Stack</h2>
+          <p class="section-subtitle">
+            [SAMPLE] Every cut serves story clarity and viewer retention—combining tight timeline
+            rhythm, clean motion graphics, balanced color, and textured audio.
+          </p>
+        </div>
+
+        <!-- 3 Editing Style Pillars -->
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num mono">01</span>
+            <h3>[SAMPLE] Retention-First Pacing</h3>
+            <p>
+              Pattern interrupts, frame-accurate J/L cuts, and seamless B-roll layering that keep
+              viewers locked in without feeling rushed.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num mono">02</span>
+            <h3>[SAMPLE] Color Grading &amp; Look Dev</h3>
+            <p>
+              Rec.709 matching across multi-cam shoots, natural skin tones, halation accents, and
+              mood-driven LUT development in DaVinci Resolve.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num mono">03</span>
+            <h3>[SAMPLE] Sound Design &amp; Mix</h3>
+            <p>
+              Dialogue de-noise &amp; compression, risers, foley beds, and music ducking calibrated
+              for YouTube, Instagram, and commercial loudness standards.
+            </p>
+          </article>
+        </div>
+
+        <!-- Software & Core Skills Badges -->
+        <div class="tools-showcase" aria-label="Editing software and skills">
+          <div class="tool-badge">
+            <span class="tool-icon tool-pr mono" aria-hidden="true">Pr</span>
+            <div class="tool-info">
+              <h4>Premiere Pro</h4>
+              <p>Primary NLE &amp; Multi-Cam Assembly</p>
+            </div>
+          </div>
+
+          <div class="tool-badge">
+            <span class="tool-icon tool-resolve" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="7.5" r="3" />
+                <circle cx="7.5" cy="15.5" r="3" />
+                <circle cx="16.5" cy="15.5" r="3" />
+              </svg>
+            </span>
+            <div class="tool-info">
+              <h4>DaVinci Resolve</h4>
+              <p>Node-Based Color &amp; Finishing</p>
+            </div>
+          </div>
+
+          <div class="tool-badge">
+            <span class="tool-icon tool-ae mono" aria-hidden="true">Ae</span>
+            <div class="tool-info">
+              <h4>After Effects</h4>
+              <p>Motion Text, Titles &amp; Speed Ramps</p>
+            </div>
+          </div>
+
+          <div class="tool-badge">
+            <span class="tool-icon tool-capcut mono" aria-hidden="true">CC</span>
+            <div class="tool-info">
+              <h4>CapCut</h4>
+              <p>Rapid Short-Form &amp; Dynamic Captions</p>
+            </div>
+          </div>
+
+          <div class="tool-badge">
+            <span class="tool-icon tool-color" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="8" />
+                <path d="M12 4a8 8 0 0 1 6.93 4M12 20a8 8 0 0 1-6.93-4" />
+              </svg>
+            </span>
+            <div class="tool-info">
+              <h4>Color Grading</h4>
+              <p>Log Conversion, Scopes &amp; Film Looks</p>
+            </div>
+          </div>
+
+          <div class="tool-badge">
+            <span class="tool-icon tool-sound" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2" />
+              </svg>
+            </span>
+            <div class="tool-info">
+              <h4>Sound Design</h4>
+              <p>SFX Layering, Foley &amp; Vocal Cleanup</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ABOUT & CONTACT SECTION
+         EDIT HERE: Replace sample bio, email address, social handles, & form endpoint
+         ======================================================================= -->
+    <section class="section section-alt" id="about">
+      <div class="container about-contact-grid">
+        <!-- About Column -->
+        <div class="about-panel">
+          <p class="section-eyebrow mono">// 03. ABOUT THE EDITOR [SAMPLE]</p>
+          <h2 class="section-title">Precision edits built for modern audiences.</h2>
+
+          <div class="editor-profile-card">
+            <div class="editor-avatar mono" aria-hidden="true">AC</div>
+            <div>
+              <h3 class="editor-name">[SAMPLE] Alex Cruz — Video Editor</h3>
+              <p class="editor-location mono">Remote Worldwide &bull; Frame.io &amp; Drive Delivery</p>
+            </div>
+          </div>
+
+          <p class="about-bio">
+            [SAMPLE] Hi, I'm Alex—a freelance video editor focused on helping creators, agencies, and
+            growing brands turn raw timelines into engaging visual stories. Whether it's a punchy
+            35-second reel or a narrative documentary-style YouTube piece, I obsess over pacing,
+            clean audio, and cohesive color.
+          </p>
+
+          <ul class="about-checklist">
+            <li>[SAMPLE] Organized project delivery with clean revision rounds</li>
+            <li>[SAMPLE] Native vertical (9:16) and widescreen (16:9) exports</li>
+            <li>[SAMPLE] Fast async collaboration via Frame.io or Google Drive</li>
+          </ul>
+
+          <!-- Direct Contact Cards -->
+          <div class="direct-contact-list" id="contact">
+            <div class="contact-item">
+              <div>
+                <span class="contact-label mono">DIRECT EMAIL [SAMPLE]</span>
+                <a href="mailto:alexcruz.edits@example.com" class="contact-value" id="sample-email-link">
+                  alexcruz.edits@example.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="copy-btn mono"
+                id="copy-email-btn"
+                data-copy="alexcruz.edits@example.com"
+                aria-label="Copy sample email address"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="contact-label mono">SOCIALS [SAMPLE]</span>
+                <!-- EDIT HERE: Replace href="#" with your real Instagram, TikTok, or YouTube URL -->
+                <a
+                  href="#contact"
+                  class="contact-value"
+                  id="social-handle-link"
+                  title="Replace this placeholder link with your social profile URL"
+                >
+                  @alexcruz.cuts
+                </a>
+              </div>
+              <span class="handle-pill mono">IG / TT / YT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Column -->
+        <div class="contact-panel">
+          <div class="contact-panel-header">
+            <span class="mono panel-tag">[SAMPLE] PROJECT INQUIRY</span>
+            <h3>Start an Edit Together</h3>
+            <p>
+              Share your footage link, rough runtime, and target platform.
+            </p>
+          </div>
+
+          <!-- =================================================================
+               EDIT HERE (Static Contact Form):
+               GitHub Pages is static-only. To receive form emails directly:
+               1) Create a free form at https://formspree.io
+               2) Paste your endpoint URL into data-form-endpoint="" below
+               If left blank (""), submitting opens a pre-filled email draft
+               using the visitor's email app (mailto:) + offers copy-to-clipboard!
+               ================================================================= -->
+          <form
+            class="contact-form"
+            id="contact-form"
+            data-form-endpoint=""
+            data-recipient-email="alexcruz.edits@example.com"
+            novalidate
+          >
+            <div class="form-row">
+              <div class="form-field">
+                <label for="client-name">Your Name</label>
+                <input
+                  type="text"
+                  id="client-name"
+                  name="name"
+                  placeholder="e.g. Jordan Lee"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="client-email">Email Address</label>
+                <input
+                  type="email"
+                  id="client-email"
+                  name="email"
+                  placeholder="you@brand.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="project-type">Project Format</label>
+              <select id="project-type" name="projectType">
+                <option value="Short-Form Reels / TikTok">Short-Form Reels / TikTok (9:16)</option>
+                <option value="YouTube Vlog / Long-Form">YouTube Vlog / Talking-Head (16:9)</option>
+                <option value="Commercial / Product Promo">Commercial / Product Promo Ad</option>
+                <option value="Cinematic Sequence / Color">Cinematic Sequence / Color &amp; Sound</option>
+                <option value="Ongoing Retainer">Monthly Editing Retainer</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="project-message">Project Details &amp; Raw Footage Link</label>
+              <textarea
+                id="project-message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your edit style, target length, deadline, or paste a Google Drive / Frame.io link..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+              <span>Send Project Brief</span>
+              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div class="form-status hidden" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="mono">[SAMPLE] Alex Cruz — Video Editor</span>
+        <p class="footer-note">Cutting raw footage into scroll-stopping stories.</p>
+      </div>
+
+      <div class="footer-links mono">
+        <a href="#clips">Clips</a>
+        <a href="#tools">Tools</a>
+        <a href="#about">About</a>
+        <a href="#hero">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       INTERACTIVE VIDEO PREVIEW MODAL
+       Supports: demo studio player, YouTube/Vimeo embeds, and local .mp4 clips
+       ========================================================================= -->
+  <div
+    class="video-modal"
+    id="video-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-heading">
+          <div class="modal-pills mono">
+            <span class="badge-category" id="modal-category">Category</span>
+            <span class="badge-aspect" id="modal-aspect">16:9</span>
+            <span class="modal-duration" id="modal-duration">0:35</span>
+          </div>
+          <h3 class="modal-title" id="modal-title">[SAMPLE] Clip Title</h3>
+        </div>
+
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close video preview"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Dynamic Player Stage -->
+      <div class="modal-stage" id="modal-stage" data-aspect="16:9">
+        <!-- Populated cleanly by script.js based on data-video-type -->
+      </div>
+
+      <div class="modal-footer">
+        <p class="modal-role" id="modal-role">Edit breakdown</p>
+        <p class="modal-hint mono" id="modal-hint"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Relative script path for GitHub Pages compatibility -->
+  <script src="./script.js"></script>
+</body>
+</html>

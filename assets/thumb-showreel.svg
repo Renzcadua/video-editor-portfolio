@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Showreel Studio Monitor Placeholder Thumbnail">
+  <defs>
+    <radialGradient id="sr-glow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#f2a93b" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#b45309" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sr-teal" cx="22%" cy="72%" r="42%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d13"/>
+      <stop offset="50%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#08090d"/>
+    </linearGradient>
+    <linearGradient id="sr-wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#f2a93b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#sr-bg)"/>
+  <rect width="1280" height="720" fill="url(#sr-glow)"/>
+  <rect width="1280" height="720" fill="url(#sr-teal)"/>
+
+  <!-- Cinema Letterbox Bars -->
+  <rect x="0" y="0" width="1280" height="64" fill="#050608" opacity="0.92"/>
+  <rect x="0" y="656" width="1280" height="64" fill="#050608" opacity="0.92"/>
+
+  <!-- Subtle Safe-Margin Rule of Thirds Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <line x1="426" y1="64" x2="426" y2="656"/>
+    <line x1="854" y1="64" x2="854" y2="656"/>
+    <line x1="0" y1="261" x2="1280" y2="261"/>
+    <line x1="0" y1="459" x2="1280" y2="459"/>
+    <rect x="72" y="96" width="1136" height="528" fill="none" stroke-dasharray="6 8"/>
+  </g>
+
+  <!-- Anamorphic Lens Rings -->
+  <g transform="translate(640 350)" fill="none">
+    <circle r="210" stroke="#f2a93b" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle r="158" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="12 8"/>
+    <circle r="108" stroke="#f2a93b" stroke-opacity="0.4" stroke-width="2"/>
+    <line x1="-290" y1="0" x2="290" y2="0" stroke="#f2a93b" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <!-- Colorist Scopes / Waveform Graphic -->
+  <path d="M120 490 Q240 410 360 465 T600 390 T840 450 T1160 360" fill="none" stroke="url(#sr-wave)" stroke-width="3" opacity="0.8"/>
+  <path d="M120 512 Q280 460 440 500 T740 430 T1160 470" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <!-- Timeline Cut Blocks -->
+  <g transform="translate(120 568)" opacity="0.9">
+    <rect x="0" y="0" width="160" height="22" rx="4" fill="#1e2433" stroke="#f2a93b" stroke-opacity="0.5"/>
+    <rect x="172" y="0" width="240" height="22" rx="4" fill="#252c3f" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <rect x="424" y="0" width="130" height="22" rx="4" fill="#1e2433" stroke="#f2a93b" stroke-opacity="0.5"/>
+    <rect x="566" y="0" width="290" height="22" rx="4" fill="#2a2219" stroke="#f2a93b" stroke-opacity="0.8"/>
+    <rect x="868" y="0" width="172" height="22" rx="4" fill="#1e2433" stroke="#ffffff" stroke-opacity="0.2"/>
+    <line x1="640" y1="-16" x2="640" y2="34" stroke="#ef4444" stroke-width="2.5"/>
+    <polygon points="633,-18 647,-18 640,-8" fill="#ef4444"/>
+  </g>
+
+  <!-- Viewfinder Corner Brackets -->
+  <g stroke="#f2a93b" stroke-width="3" fill="none" opacity="0.75">
+    <path d="M56 124 V92 H88"/>
+    <path d="M1224 124 V92 H1192"/>
+    <path d="M56 596 V628 H88"/>
+    <path d="M1224 596 V628 H1192"/>
+  </g>
+</svg>
