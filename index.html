@@ -1,680 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- =========================================================================
-       EDIT HERE: Page Title & Meta Description (Shows in browser tab & search)
-       ========================================================================= -->
-  <title>Renz Errol Salonga Cadua — Video Editor Portfolio</title>
-  <meta
-    name="description"
-    content="Portfolio of Renz Errol Salonga Cadua — Video Editor. Cutting raw footage into scroll-stopping stories across short-form reels, YouTube, and brand commercials."
-  />
-
-  <!-- Relative paths ensure 100% compatibility with GitHub Pages subpaths -->
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio currently under development.">
+  <title>Portfolio | Under Development</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #f5f5f5;
+      color: #171717;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container {
+      width: 100%;
+      max-width: 760px;
+      padding: 64px 42px;
+      text-align: center;
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 18px;
+      box-shadow: 0 18px 55px rgba(0, 0, 0, 0.06);
+    }
+    .status {
+      display: inline-block;
+      margin-bottom: 28px;
+      padding: 9px 15px;
+      border: 1px solid #d4d4d4;
+      border-radius: 999px;
+      color: #525252;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .status::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin: 0 9px 1px 0;
+      border-radius: 50%;
+      background: #16a34a;
+    }
+    h1 {
+      margin-bottom: 18px;
+      font-size: clamp(36px, 7vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+    }
+    h1 span { color: #737373; }
+    .message {
+      max-width: 540px;
+      margin: 0 auto;
+      color: #666;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+    .divider {
+      width: 54px;
+      height: 3px;
+      margin: 34px auto;
+      background: #171717;
+    }
+    .footer {
+      color: #999;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+    @media (max-width: 520px) {
+      .container { padding: 48px 24px; }
+      h1 { letter-spacing: -1.2px; }
+      .message { font-size: 14px; }
+    }
+  </style>
 </head>
 <body>
-  <!-- Skip link for keyboard & screen-reader accessibility -->
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- Subtle cinema grain & ambient glow backdrop -->
-  <div class="studio-backdrop" aria-hidden="true"></div>
-
-  <!-- =========================================================================
-       NAVIGATION BAR
-       ========================================================================= -->
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <!-- EDIT HERE: Brand / Editor Logo & Name -->
-      <a href="#hero" class="brand" aria-label="Renz Errol Salonga Cadua Video Editor Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
-            <rect x="2" y="4" width="24" height="20" rx="5" stroke="currentColor" stroke-width="2" />
-            <polygon points="11,9.5 19.5,14 11,18.5" fill="currentColor" />
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">Renz Errol Salonga Cadua</span>
-          <span class="brand-role">Video Editor</span>
-        </span>
-      </a>
-
-      <!-- Mobile menu toggle -->
-      <button
-        type="button"
-        class="nav-toggle"
-        id="nav-toggle"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-        aria-label="Toggle navigation menu"
-      >
-        <span class="nav-toggle-line"></span>
-        <span class="nav-toggle-line"></span>
-        <span class="nav-toggle-line"></span>
-      </button>
-
-      <!-- Navigation links -->
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="#clips" class="nav-link">Showreel &amp; Clips</a></li>
-          <li><a href="#tools" class="nav-link">Services &amp; Tools</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#contact" class="nav-cta">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <!-- =======================================================================
-         HERO SECTION
-         EDIT HERE: Update availability badge, headline, tagline, intro, and Showreel
-         ======================================================================= -->
-    <section class="hero section" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="status-badge">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Available for Freelance &amp; Monthly Retainers</span>
-          </div>
-
-          <div class="hero-editor-chip">
-            <!-- EDIT HERE: Swap ./assets/img/Profile.jpg if you update your portrait -->
-            <span class="hero-avatar">
-              <img
-                src="./assets/img/Profile.jpg"
-                alt="Portrait of Renz Errol Salonga Cadua"
-                width="1366"
-                height="2048"
-              />
-            </span>
-            <p class="hero-kicker mono">Renz Errol Salonga Cadua — Video Editor</p>
-          </div>
-
-          <h1 class="hero-title">
-            Cutting raw footage into
-            <span class="text-accent">scroll-stopping</span> stories.
-          </h1>
-
-          <p class="hero-intro">
-            High-retention short-form ads, AI-enhanced product creatives, kinetic motion graphics,
-            and crisp talking-head VSLs. Built to stop the scroll and convert across TikTok, Reels,
-            and YouTube.
-          </p>
-
-          <div class="hero-actions">
-            <!-- =================================================================
-                 EDIT HERE (Featured Edit):
-                 Uses Google Drive File ID from your Portfolio Videos folder.
-                 ================================================================= -->
-            <button
-              type="button"
-              class="btn btn-primary js-video-trigger"
-              data-clip-title="Honeybalm Winter Crack AI HUD"
-              data-clip-category="AI Ads"
-              data-clip-duration="0:30"
-              data-clip-aspect="9:16"
-              data-clip-role="AI-generated hook visual, gamified HUD overlay, captions &amp; punchy SFX"
-              data-video-type="embed"
-              data-video-src="https://drive.google.com/file/d/1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC/view"
-              data-demo-mode="reel"
-            >
-              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
-                <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
-              </svg>
-              <span>Watch Featured Edit</span>
-            </button>
-
-            <a href="#clips" class="btn btn-secondary">
-              <span>Browse 38 Drive Edits</span>
-              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-          </div>
-
-          <!-- EDIT HERE: Quick highlight stats -->
-          <dl class="hero-metrics" aria-label="Studio highlights">
-            <div class="metric-item">
-              <dt>Portfolio</dt>
-              <dd class="mono">38 Published Cuts</dd>
-            </div>
-            <div class="metric-item">
-              <dt>Specialties</dt>
-              <dd class="mono">UGC &bull; AI &bull; Motion</dd>
-            </div>
-            <div class="metric-item">
-              <dt>Primary Format</dt>
-              <dd class="mono">9:16 Vertical &bull; VSL</dd>
-            </div>
-          </dl>
-        </div>
-
-        <!-- Featured Studio Monitor Card -->
-        <div class="hero-showcase">
-          <div class="showreel-monitor">
-            <div class="monitor-topbar mono">
-              <div class="monitor-rec">
-                <span class="rec-dot" aria-hidden="true"></span>
-                <span>FEATURED</span>
-              </div>
-              <span class="monitor-filename">HONEYBALM_AI_HUD_R1.MP4</span>
-              <span class="monitor-specs">9:16 &bull; 30 FPS</span>
-            </div>
-
-            <button
-              type="button"
-              class="monitor-screen monitor-screen-vertical js-video-trigger"
-              aria-label="Play featured edit Honeybalm Winter Crack AI HUD"
-              data-clip-title="Honeybalm Winter Crack AI HUD"
-              data-clip-category="AI Ads"
-              data-clip-duration="0:30"
-              data-clip-aspect="9:16"
-              data-clip-role="AI-generated hook visual, gamified HUD overlay, captions &amp; punchy SFX"
-              data-video-type="embed"
-              data-video-src="https://drive.google.com/file/d/1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC/view"
-              data-demo-mode="reel"
-            >
-              <span class="monitor-seq-tag mono" aria-hidden="true">SEQ // 9:16</span>
-              <img
-                src="https://drive.google.com/thumbnail?id=1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC&sz=w720"
-                data-fallback-src="./assets/thumb-showreel.svg"
-                referrerpolicy="no-referrer"
-                alt="Featured edit preview frame: Honeybalm Winter Crack AI HUD"
-                class="monitor-thumb monitor-thumb-vertical"
-                width="360"
-                height="640"
-              />
-              <div class="monitor-overlay">
-                <span class="play-ring" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
-                    <path d="M8 5.5v13l11-6.5-11-6.5Z" />
-                  </svg>
-                </span>
-                <span class="play-label mono">PLAY FEATURED CUT // 0:30</span>
-              </div>
-            </button>
-
-            <!-- Studio NLE mini timeline decoration -->
-            <div class="monitor-timeline" aria-hidden="true">
-              <div class="timeline-ruler mono">
-                <span>00:00</span>
-                <span>00:10</span>
-                <span>00:20</span>
-                <span>00:30</span>
-              </div>
-              <div class="timeline-tracks">
-                <div class="track-row">
-                  <span class="track-label mono">V2</span>
-                  <div class="track-blocks">
-                    <span class="t-block t-amber" style="left: 4%; width: 28%;">HUD &amp; Titles</span>
-                    <span class="t-block t-teal" style="left: 44%; width: 34%;">Captions</span>
-                  </div>
-                </div>
-                <div class="track-row">
-                  <span class="track-label mono">V1</span>
-                  <div class="track-blocks">
-                    <span class="t-block t-slate" style="left: 0%; width: 30%;">AI Hook</span>
-                    <span class="t-block t-slate" style="left: 32%; width: 42%;">Product Demo</span>
-                    <span class="t-block t-slate" style="left: 76%; width: 24%;">CTA</span>
-                  </div>
-                </div>
-                <div class="track-row">
-                  <span class="track-label mono">A1</span>
-                  <div class="track-blocks">
-                    <span class="t-block t-rose" style="left: 0%; width: 99%;">VO Cleanup &amp; Beat-Synced SFX</span>
-                  </div>
-                </div>
-                <div class="timeline-playhead"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =======================================================================
-         SELECTED VIDEO CLIPS SHOWCASE (Synced with Google Drive Portfolio Folder)
-         EDIT HERE: Edit or add video entries inside DRIVE_CLIPS in script.js
-         ======================================================================= -->
-    <section class="section section-alt" id="clips">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-heading-group">
-            <p class="section-eyebrow mono">// 01. SELECTED CUTS</p>
-            <h2 class="section-title">Featured Video Showcase</h2>
-            <p class="section-subtitle">
-              Real client &amp; creative cuts synced from Google Drive across AI ads, kinetic motion
-              graphics, talking-head VSLs, and UGC campaigns. Click any frame to play.
-            </p>
-          </div>
-
-          <!-- Filter Buttons -->
-          <div class="filter-bar" role="group" aria-label="Filter video clips by category">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
-              All <span class="filter-count mono" data-count="all">38</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">
-              AI Ads <span class="filter-count mono" data-count="ai">9</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="motion" aria-pressed="false">
-              Motion Graphics <span class="filter-count mono" data-count="motion">4</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="talking-heads" aria-pressed="false">
-              Talking Heads &amp; VSL <span class="filter-count mono" data-count="talking-heads">8</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="ugc" aria-pressed="false">
-              UGC &amp; Brand Ads <span class="filter-count mono" data-count="ugc">17</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Rendered cleanly by script.js from DRIVE_CLIPS -->
-        <div class="clips-grid" id="clips-grid"></div>
-
-        <div class="clips-actions">
-          <button type="button" class="btn btn-secondary" id="toggle-all-clips-btn">
-            Show All 38 Drive Edits (+30 more)
-          </button>
-          <a
-            href="https://drive.google.com/drive/folders/1m8f7hAz6bV-nzL7cX7-UKyfpbzwIIBjv?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-ghost"
-          >
-            <span>Open Google Drive Folder</span>
-            <svg class="btn-icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M7 13L15 5M9 5h6v6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
-        </div>
-
-        <p class="clips-empty hidden" id="clips-empty">
-          No clips match this category yet. Select <strong>All</strong> to view all edits.
-        </p>
-      </div>
-    </section>
-
-    <!-- =======================================================================
-         EDITING STYLE & TOOLS SECTION
-         EDIT HERE: Customize your editing services, software stack, and skill badges
-         ======================================================================= -->
-    <section class="section" id="tools">
-      <div class="container">
-        <div class="section-header section-header-stacked">
-          <p class="section-eyebrow mono">// 02. CRAFT &amp; TOOLKIT</p>
-          <h2 class="section-title">Editing Style &amp; Software Stack</h2>
-          <p class="section-subtitle">
-            Every cut serves story clarity and viewer retention—combining thumb-stopping hooks,
-            motion typography, balanced color, and textured audio.
-          </p>
-        </div>
-
-        <!-- 3 Editing Style Pillars -->
-        <div class="pillars-grid">
-          <article class="pillar-card">
-            <span class="pillar-num mono">01</span>
-            <h3>High-Converting Hooks &amp; Pacing</h3>
-            <p>
-              Thumb-stopping first 3 seconds, UGC storytelling structure, and tight rhythmic cuts
-              engineered for TikTok Shop, Reels, and paid performance ads.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-num mono">02</span>
-            <h3>AI Creative &amp; Motion Graphics</h3>
-            <p>
-              AI-enhanced visual hooks, 3D product motion, kinetic flavor typography, and cohesive
-              brand rebranding packages built in After Effects and Resolve.
-            </p>
-          </article>
-
-          <article class="pillar-card">
-            <span class="pillar-num mono">03</span>
-            <h3>Talking-Head VSL &amp; Sound Mix</h3>
-            <p>
-              Clean vocal EQ, dynamic readability captions, B-roll layering, and punchy SFX for
-              2-minute VSLs and 9-minute commentary episodes.
-            </p>
-          </article>
-        </div>
-
-        <!-- Software & Core Skills Badges -->
-        <div class="tools-showcase" aria-label="Editing software and skills">
-          <div class="tool-badge">
-            <span class="tool-icon tool-pr mono" aria-hidden="true">Pr</span>
-            <div class="tool-info">
-              <h4>Premiere Pro</h4>
-              <p>Primary NLE &amp; Multi-Cam Assembly</p>
-            </div>
-          </div>
-
-          <div class="tool-badge">
-            <span class="tool-icon tool-resolve" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="7.5" r="3" />
-                <circle cx="7.5" cy="15.5" r="3" />
-                <circle cx="16.5" cy="15.5" r="3" />
-              </svg>
-            </span>
-            <div class="tool-info">
-              <h4>DaVinci Resolve</h4>
-              <p>Node-Based Color &amp; Finishing</p>
-            </div>
-          </div>
-
-          <div class="tool-badge">
-            <span class="tool-icon tool-ae mono" aria-hidden="true">Ae</span>
-            <div class="tool-info">
-              <h4>After Effects</h4>
-              <p>Motion Text, Titles &amp; Speed Ramps</p>
-            </div>
-          </div>
-
-          <div class="tool-badge">
-            <span class="tool-icon tool-capcut mono" aria-hidden="true">CC</span>
-            <div class="tool-info">
-              <h4>CapCut</h4>
-              <p>Rapid Short-Form &amp; Dynamic Captions</p>
-            </div>
-          </div>
-
-          <div class="tool-badge">
-            <span class="tool-icon tool-color" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="8" />
-                <path d="M12 4a8 8 0 0 1 6.93 4M12 20a8 8 0 0 1-6.93-4" />
-              </svg>
-            </span>
-            <div class="tool-info">
-              <h4>Color Grading</h4>
-              <p>Log Conversion, Scopes &amp; Film Looks</p>
-            </div>
-          </div>
-
-          <div class="tool-badge">
-            <span class="tool-icon tool-sound" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                <path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2" />
-              </svg>
-            </span>
-            <div class="tool-info">
-              <h4>Sound Design</h4>
-              <p>SFX Layering, Foley &amp; Vocal Cleanup</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =======================================================================
-         ABOUT & CONTACT SECTION
-         EDIT HERE: Replace sample bio, email address, social handles, & form endpoint
-         ======================================================================= -->
-    <section class="section section-alt" id="about">
-      <div class="container about-contact-grid">
-        <!-- About Column -->
-        <div class="about-panel">
-          <p class="section-eyebrow mono">// 03. ABOUT THE EDITOR</p>
-          <h2 class="section-title">Precision edits built for modern audiences.</h2>
-
-          <div class="editor-profile-card">
-            <!-- EDIT HERE: Swap ./assets/img/Profile.jpg with a new portrait anytime -->
-            <div class="editor-portrait-frame">
-              <img
-                src="./assets/img/Profile.jpg"
-                alt="Studio portrait of Renz Errol Salonga Cadua seated in editing chair"
-                class="editor-portrait-img"
-                loading="lazy"
-                width="1366"
-                height="2048"
-              />
-              <span class="portrait-badge mono">24 FPS // STUDIO</span>
-            </div>
-
-            <div class="editor-profile-meta">
-              <span class="portrait-role-tag mono">LEAD VIDEO EDITOR</span>
-              <h3 class="editor-name">Renz Errol Salonga Cadua</h3>
-              <p class="editor-location mono">Video Editor &bull; Frame.io &amp; Drive Delivery</p>
-              <div class="editor-mini-tags mono">
-                <span>AI &amp; UGC Ads</span>
-                <span>Motion Graphics</span>
-                <span>Talking Heads</span>
-              </div>
-            </div>
-          </div>
-
-          <p class="about-bio">
-            Hi, I'm Renz—a freelance video editor specializing in high-retention short-form ads,
-            AI-enhanced product creatives, 3D/kinetic motion graphics, and talking-head VSLs. From
-            punchy 10-second social hooks to 9-minute commentary cuts, I blend sharp pacing, bold
-            captions, and crisp sound design built to convert.
-          </p>
-
-          <ul class="about-checklist">
-            <li>Organized project delivery with clean revision rounds</li>
-            <li>Native vertical (9:16) and widescreen (16:9) exports</li>
-            <li>Fast async collaboration via Frame.io or Google Drive</li>
-          </ul>
-
-          <!-- Direct Contact Cards -->
-          <div class="direct-contact-list" id="contact">
-            <div class="contact-item">
-              <div>
-                <span class="contact-label mono">DIRECT EMAIL</span>
-                <a href="mailto:renz.cadua.edits@example.com" class="contact-value" id="direct-email-link">
-                  renz.cadua.edits@example.com
-                </a>
-              </div>
-              <button
-                type="button"
-                class="copy-btn mono"
-                id="copy-email-btn"
-                data-copy="renz.cadua.edits@example.com"
-                aria-label="Copy email address"
-              >
-                Copy
-              </button>
-            </div>
-
-            <div class="contact-item">
-              <div>
-                <span class="contact-label mono">SOCIALS</span>
-                <!-- EDIT HERE: Replace href="#contact" with your real Instagram, TikTok, or YouTube URL -->
-                <a
-                  href="#contact"
-                  class="contact-value"
-                  id="social-handle-link"
-                  title="Social profile"
-                >
-                  @renz.cuts
-                </a>
-              </div>
-              <span class="handle-pill mono">IG / TT / YT</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact Form Column -->
-        <div class="contact-panel">
-          <div class="contact-panel-header">
-            <span class="mono panel-tag">PROJECT INQUIRY</span>
-            <h3>Start an Edit Together</h3>
-            <p>
-              Share your footage link, rough runtime, and target platform.
-            </p>
-          </div>
-
-          <!-- =================================================================
-               EDIT HERE (Static Contact Form):
-               GitHub Pages is static-only. To receive form emails directly:
-               1) Create a free form at https://formspree.io
-               2) Paste your endpoint URL into data-form-endpoint="" below
-               If left blank (""), submitting opens a pre-filled email draft
-               using the visitor's email app (mailto:) + offers copy-to-clipboard!
-               ================================================================= -->
-          <form
-            class="contact-form"
-            id="contact-form"
-            data-form-endpoint=""
-            data-recipient-email="renz.cadua.edits@example.com"
-            novalidate
-          >
-            <div class="form-row">
-              <div class="form-field">
-                <label for="client-name">Your Name</label>
-                <input
-                  type="text"
-                  id="client-name"
-                  name="name"
-                  placeholder="e.g. Jordan Lee"
-                  required
-                  autocomplete="name"
-                />
-              </div>
-
-              <div class="form-field">
-                <label for="client-email">Email Address</label>
-                <input
-                  type="email"
-                  id="client-email"
-                  name="email"
-                  placeholder="you@brand.com"
-                  required
-                  autocomplete="email"
-                />
-              </div>
-            </div>
-
-            <div class="form-field">
-              <label for="project-type">Project Format</label>
-              <select id="project-type" name="projectType">
-                <option value="Short-Form Reels / TikTok">Short-Form Reels / TikTok (9:16)</option>
-                <option value="YouTube Vlog / Long-Form">YouTube Vlog / Talking-Head (16:9)</option>
-                <option value="Commercial / Product Promo">Commercial / Product Promo Ad</option>
-                <option value="Cinematic Sequence / Color">Cinematic Sequence / Color &amp; Sound</option>
-                <option value="Ongoing Retainer">Monthly Editing Retainer</option>
-              </select>
-            </div>
-
-            <div class="form-field">
-              <label for="project-message">Project Details &amp; Raw Footage Link</label>
-              <textarea
-                id="project-message"
-                name="message"
-                rows="4"
-                placeholder="Tell me about your edit style, target length, deadline, or paste a Google Drive / Frame.io link..."
-                required
-              ></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
-              <span>Send Project Brief</span>
-              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </button>
-
-            <div class="form-status hidden" id="form-status" role="status" aria-live="polite"></div>
-          </form>
-        </div>
-      </div>
-    </section>
+  <main class="container">
+    <div class="status">Work in Progress</div>
+    <h1>Portfolio <span>Under Development</span></h1>
+    <p class="message">
+      I'm currently working on enhancing and improving my portfolio.
+      This page is still under development as I prepare to showcase my
+      projects, skills, and professional experience.
+      <br><br>
+      Thank you for your patience. Please check back soon!
+    </p>
+    <div class="divider"></div>
+    <p class="footer">NEW AND IMPROVED PORTFOLIO COMING SOON</p>
   </main>
-
-  <!-- =========================================================================
-       FOOTER
-       ========================================================================= -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="mono">Renz Errol Salonga Cadua — Video Editor</span>
-        <p class="footer-note">Cutting raw footage into scroll-stopping stories.</p>
-      </div>
-
-      <div class="footer-links mono">
-        <a href="#clips">Clips</a>
-        <a href="#tools">Tools</a>
-        <a href="#about">About</a>
-        <a href="#hero">Back to Top &uarr;</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- =========================================================================
-       INTERACTIVE VIDEO PREVIEW MODAL
-       Supports: demo studio player, YouTube/Vimeo embeds, and local .mp4 clips
-       ========================================================================= -->
-  <div
-    class="video-modal"
-    id="video-modal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modal-title"
-    hidden
-  >
-    <div class="modal-backdrop" id="modal-backdrop"></div>
-    <div class="modal-dialog">
-      <div class="modal-header">
-        <div class="modal-heading">
-          <div class="modal-pills mono">
-            <span class="badge-category" id="modal-category">Category</span>
-            <span class="badge-aspect" id="modal-aspect">16:9</span>
-            <span class="modal-duration" id="modal-duration">0:35</span>
-          </div>
-          <h3 class="modal-title" id="modal-title">Video Preview</h3>
-        </div>
-
-        <button
-          type="button"
-          class="modal-close"
-          id="modal-close"
-          aria-label="Close video preview"
-        >
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M6 6l12 12M18 6L6 18" />
-          </svg>
-        </button>
-      </div>
-
-      <!-- Dynamic Player Stage -->
-      <div class="modal-stage" id="modal-stage" data-aspect="16:9">
-        <!-- Populated cleanly by script.js based on data-video-type -->
-      </div>
-
-      <div class="modal-footer">
-        <p class="modal-role" id="modal-role">Edit breakdown</p>
-        <div class="modal-footer-meta mono">
-          <p class="modal-hint" id="modal-hint"></p>
-          <a
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="modal-external-link hidden"
-            id="modal-external-link"
-          >
-            Open in Drive &nearr;
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast feedback notification -->
-  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
-
-  <!-- Relative script path for GitHub Pages compatibility -->
-  <script src="./script.js"></script>
 </body>
 </html>
