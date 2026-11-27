@@ -12,7 +12,7 @@ A dark-mode, studio-inspired static portfolio website built with pure **HTML5**,
 
 ## Quick Customization
 
-1. Open `index.html` and search for `EDIT HERE` or `[SAMPLE]`.
+1. Open `index.html` and search for `EDIT HERE`.
 2. Replace the name, tagline, bio, email, social handle, and clip descriptions.
 3. Drop custom thumbnails into `./assets/` and update the `<img>` `src` paths.
 4. For each video clip, update `data-video-type` and `data-video-src`:

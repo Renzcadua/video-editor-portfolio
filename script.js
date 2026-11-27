@@ -7,6 +7,476 @@
   "use strict";
 
   // --------------------------------------------------------------------------
+  // Portfolio Video Catalog (Synced with Google Drive: Portfolio Videos)
+  // EDIT HERE: Add, reorder, or set featured: true on any clip below.
+  // --------------------------------------------------------------------------
+  const DRIVE_CLIPS = [
+    // --- A.I VIDEOS (9) ---
+    {
+      id: "1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC",
+      title: "Honeybalm Winter Crack AI HUD",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:30",
+      aspect: "9:16",
+      role: "Stylized AI hook with gamified health-bar HUD & punchy SFX",
+      stack: "AI Workflow • After Effects",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: true,
+    },
+    {
+      id: "11mP-zmIqyKVHFeTyAIElCxHpx_wpQuRX",
+      title: "Honeybalm TOF Dry Lips AI Hook",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:54",
+      aspect: "9:16",
+      role: "Top-of-funnel AI/UGC dry-lips hook ad & retention pacing",
+      stack: "AI Workflow • Premiere Pro",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: true,
+    },
+    {
+      id: "1hoC2wxuzbzPmfeObp4lhb-oZYI2RWH12",
+      title: "Honeybalm Popcorn AI Promo #1",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:09",
+      aspect: "9:16",
+      role: "AI product promo with bold kinetic popcorn stand hook",
+      stack: "AI Workflow • CapCut",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1ZMGYZVjKHC8lm722cra5KEeuHxtm1Fk0",
+      title: "Honeybalm Popcorn AI Promo #2",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:10",
+      aspect: "9:16",
+      role: "Animated popping kernels & bold flavor title reveal",
+      stack: "AI Workflow • Motion Text",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "19CkvxFZ-rU-hd_39kzsxjcgPHWYKDpyC",
+      title: "Honeybalm Popcorn AI Macro Hook",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:17",
+      aspect: "9:16",
+      role: "Macro visual close-up hook & AI product pacing",
+      stack: "AI Workflow • Premiere Pro",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1oLU4QpyIdW3BUOyX2RzK0Gvt8Vopx5IF",
+      title: "Honeybalm Cinema Scene AI",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:10",
+      aspect: "9:16",
+      role: "AI-generated movie-theater narrative product opener",
+      stack: "AI Workflow • Color Grade",
+      fallbackThumb: "./assets/thumb-travel.svg",
+      featured: false,
+    },
+    {
+      id: "1W1y38o0vQbbHZxrMxRnqmACtWVFdSG_8",
+      title: "UGC Festival V2 (AI Enhanced)",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:46",
+      aspect: "9:16",
+      role: "AI-enhanced outdoor festival presenter ad & dynamic cuts",
+      stack: "AI Workflow • CapCut",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1P-knbT6oQl6f0DJ33RHHqUKgdJb4Barz",
+      title: "Lip Balm Addiction Hook + UBR",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:31",
+      aspect: "9:16",
+      role: "TikTok caption hook, UBR callouts & ingredient pacing",
+      stack: "Premiere Pro • Captions",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1K5CSmeFOpLgRCmIDJzt7-o4aDj_IxMDd",
+      title: "Bedroom UGC Hook + Ingredients",
+      category: "ai",
+      categoryLabel: "AI Ads",
+      duration: "0:32",
+      aspect: "9:16",
+      role: "Creator script pacing, ingredient overlays & sound design",
+      stack: "CapCut • SFX",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+
+    // --- MOTION GRAPHICS (4) ---
+    {
+      id: "1WMWLbbJGlbQY-ligvJsMELR0KYO7zGu_",
+      title: "Honeybalm Chocolate 3D Motion",
+      category: "motion",
+      categoryLabel: "Motion Graphics",
+      duration: "0:07",
+      aspect: "9:16",
+      role: "3D product motion graphic with floating chocolate & kinetic titles",
+      stack: "After Effects • 3D Motion",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: true,
+    },
+    {
+      id: "19-EyaORahM8kLkV74lpeTzj7WKvTVbWs",
+      title: "Honeybalm Rebranding Motion #1",
+      category: "motion",
+      categoryLabel: "Motion Graphics",
+      duration: "0:10",
+      aspect: "9:16",
+      role: "Clean kinetic typography & multi-flavor rebranding animation",
+      stack: "After Effects • Typography",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: true,
+    },
+    {
+      id: "1Z06suXsgwDQcO7MgeAung_YKq3rqOkDa",
+      title: "Honeybalm Rebranding Motion #2",
+      category: "motion",
+      categoryLabel: "Motion Graphics",
+      duration: "0:06",
+      aspect: "9:16",
+      role: "Minimalist light-backdrop motion graphics & smooth easing",
+      stack: "After Effects • Motion",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+    {
+      id: "1MOZdNQn3opcGC3tvOcV387RJ5YlJgZMt",
+      title: "Honeybalm Rebranding Motion #4",
+      category: "motion",
+      categoryLabel: "Motion Graphics",
+      duration: "0:07",
+      aspect: "9:16",
+      role: "Warm minimalist product motion & clean brand transitions",
+      stack: "After Effects • Motion",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+
+    // --- TALKING HEADS & VSL (8) ---
+    {
+      id: "19azeP2zuRR3IJrSyFeEQyzKVdKwDF4vw",
+      title: "Honeybalm VSL Hook Edit V1",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "2:04",
+      aspect: "9:16",
+      role: "Long-form vertical VSL pacing, macro openers & bold captions",
+      stack: "Premiere Pro • VSL",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: true,
+    },
+    {
+      id: "10csdrpyl_jmTfmhNjO_5JFMviILRkOIc",
+      title: "Sports Picks Commentary (Mikko #62)",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "8:46",
+      aspect: "9:16",
+      role: "Long-form talking-head sports commentary with yellow caption bar",
+      stack: "Premiere Pro • Vocal Mix",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: true,
+    },
+    {
+      id: "1h-kOoh2ZapYLAkIis3kqRN4wqSoYwb0w",
+      title: "Honeybalm VSL Hook Edit V2",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "2:00",
+      aspect: "9:16",
+      role: "Alternative VSL hook sequence with retention captions & mix",
+      stack: "Premiere Pro • VSL",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "1awMLNFpG96nKxfg3m4oboVREWNayzGL2",
+      title: "UGC SPF Sun Age Hook",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "0:24",
+      aspect: "9:16",
+      role: "Talking-head creator skincare reel with top banner hook",
+      stack: "CapCut • Captions",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "1k5v0iWwsCJDFnkbRb5Lv48w5KBXKHzo2",
+      title: "5 Reasons Brands Fail on TikTok Shop",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "0:43",
+      aspect: "9:16",
+      role: "Short-form educational talking-head edit & crisp jump cuts",
+      stack: "Premiere Pro • Captions",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "1gi3h9IqI5_xZoH4P7d_j6j3tyQomhHov",
+      title: "5 Reasons Products Go Viral on TikTok Shop",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "0:57",
+      aspect: "9:16",
+      role: "Fast-paced creator breakdown, B-roll cutaways & voice cleanup",
+      stack: "Premiere Pro • Sound Mix",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "1Fv9SdQYGIcetwfuhYhFeAFphbRdfd5Sm",
+      title: "KIEL R1 — Talking-Head Vlog",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "0:44",
+      aspect: "9:16",
+      role: "Vertical talking-head vlog cut with smooth pacing & audio",
+      stack: "Premiere Pro • Color",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "1fYyGLsHULKTCQoxioCAa0QAvRoDNHbth",
+      title: "Sports Picks Commentary (Mikko #65)",
+      category: "talking-heads",
+      categoryLabel: "Talking Heads & VSL",
+      duration: "9:05",
+      aspect: "9:16",
+      role: "Long-form talking-head sports analysis, pacing & caption bar",
+      stack: "Premiere Pro • Vocal Mix",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+
+    // --- UGC & BRAND ADS (17) ---
+    {
+      id: "1MMQuQN8u8w9jpKeGJdUDotptFH2uzbS-",
+      title: "Karate Kitty — Compilation Ad #1",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "2:28",
+      aspect: "9:16",
+      role: "Dynamic pet-product UGC compilation with fast motion transitions",
+      stack: "Premiere Pro • Transitions",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: true,
+    },
+    {
+      id: "1p_9B-6fgFr51Y2tD--D3mwMzEQ_ZTLME",
+      title: "Kitty Kurlz — Hands-On Demo #4",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "1:02",
+      aspect: "9:16",
+      role: "Hands-on product demo pacing, feature callouts & captions",
+      stack: "CapCut • Premiere Pro",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: true,
+    },
+    {
+      id: "1Tjw_WTw0XJbAgwzIOgq1JBDBqDz8eYka",
+      title: "Honeybalm Lip Scrub Brand Ad",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:11",
+      aspect: "9:16",
+      role: "Branded purple 3-jar product showcase & kinetic title hook",
+      stack: "After Effects • Promo",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+    {
+      id: "1RDYnoyvvl26Cr9in4zDzfvksVZ_tl6Q9",
+      title: "Honeybalm Fam vs Team Ratings",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:17",
+      aspect: "9:16",
+      role: "Aesthetic flat-lay UGC split rating comparison & overlays",
+      stack: "CapCut • Motion Text",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1EINverKBlGW8a7LC6u3AJAmpVgDdR4mc",
+      title: "Honeybalm Customer Flavor Ratings",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:34",
+      aspect: "9:16",
+      role: "UGC presenter flavor rating edit with crisp retention cuts",
+      stack: "CapCut • Premiere Pro",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1LpqK5boXPsIuTbqeAsqJWvnrGN6OwpRi",
+      title: "Honeybalm SPF Comment-Reply Ad",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:14",
+      aspect: "9:16",
+      role: "TikTok comment-reply UGC hook over poolside product shot",
+      stack: "CapCut • TikTok Ad",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "19E2rYOlDGXEKcZ3QP2eVhLZwTRH2zvs5",
+      title: "Honeybalm Macro Skincare Hook",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:27",
+      aspect: "9:16",
+      role: "Macro skincare close-up opener, transitions & sound design",
+      stack: "Premiere Pro • SFX",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "17d7xSsODAwVpTx86nlkm-_0NViHW1iBq",
+      title: "Karate Kitty — Indoor Pet Ad #2",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "1:58",
+      aspect: "9:16",
+      role: "Story-driven pet UGC ad with smooth indoor B-roll rhythm",
+      stack: "Premiere Pro • UGC",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1Ijau10GBI_AHx2Z9RBqj4mIxG-S3zeHD",
+      title: "Karate Kitty — Acoustic Story #3",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "1:56",
+      aspect: "9:16",
+      role: "Lifestyle narrative cut pairing acoustic guitar & pet B-roll",
+      stack: "Premiere Pro • Audio Mix",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "13npqz_vLpjQGNFih0xtESBUCwkcpzDHX",
+      title: "Karate Kitty — Creator Demo #4",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "1:43",
+      aspect: "9:16",
+      role: "Talking-head & kitchen pet-owner UGC pacing & cleanup",
+      stack: "Premiere Pro • Captions",
+      fallbackThumb: "./assets/thumb-vlog.svg",
+      featured: false,
+    },
+    {
+      id: "1OAL0s08wzfdxa0Yi6BBmBp56SZJlmjkr",
+      title: "Karate Kitty — Action UGC #5",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "2:30",
+      aspect: "9:16",
+      role: "Longer-form UGC pet-interaction cut & engagement hooks",
+      stack: "Premiere Pro • SFX",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+    {
+      id: "1Pw975rrCKLRjWeyfjTg_yu16Q8dLSXSA",
+      title: "Kitty Kurlz — Product Ad #1",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "2:03",
+      aspect: "9:16",
+      role: "Direct-response cat toy UGC edit with clear benefit pacing",
+      stack: "Premiere Pro • UGC",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+    {
+      id: "1STnKyHo6ctWU9mmf2DzeiE6fCVunH6Xm",
+      title: "Kitty Kurlz — Tabby Showcase #2",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:49",
+      aspect: "9:16",
+      role: "Tight sub-minute product showcase & reaction B-roll cuts",
+      stack: "CapCut • Premiere Pro",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+    {
+      id: "16pkGRUnh-NhNdd3GlTj9gpS6wO8vodj6",
+      title: "Kitty Kurlz — Play Session #3",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "1:35",
+      aspect: "9:16",
+      role: "Rhythm-matched product demo featuring playful reaction shots",
+      stack: "Premiere Pro • Audio",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+    {
+      id: "1aaYYfVK9KIceHl0v4aCZProYdAKWU90R",
+      title: "Kitty Kurlz — Presenter Pitch #5",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:48",
+      aspect: "9:16",
+      role: "UGC presenter pitch hook, visual demonstrations & captions",
+      stack: "CapCut • Captions",
+      fallbackThumb: "./assets/thumb-promo.svg",
+      featured: false,
+    },
+    {
+      id: "1aWaRzmonagFo8IO48TcnzDFQbNTD0Vxq",
+      title: "Andres — Outdoor Lifestyle Edit",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:59",
+      aspect: "9:16",
+      role: "Outdoor walk-and-follow lifestyle & fitness sequence",
+      stack: "Premiere Pro • Color Grade",
+      fallbackThumb: "./assets/thumb-travel.svg",
+      featured: false,
+    },
+    {
+      id: "1uy0bmkeHUZVhMVYVSa7Tu-vOo6_gS7xl",
+      title: "Outdoor Voice-Over Trial Cut",
+      category: "ugc",
+      categoryLabel: "UGC & Brand Ads",
+      duration: "0:22",
+      aspect: "9:16",
+      role: "Handheld B-roll sequencing synced to crisp voice-over",
+      stack: "Premiere Pro • Voice Mix",
+      fallbackThumb: "./assets/thumb-reel.svg",
+      featured: false,
+    },
+  ];
+
+  // --------------------------------------------------------------------------
   // DOM References
   // --------------------------------------------------------------------------
   const siteHeader = document.getElementById("site-header");
@@ -15,10 +485,10 @@
   const navLinks = primaryNav ? primaryNav.querySelectorAll("a") : [];
 
   const filterButtons = document.querySelectorAll(".filter-btn");
-  const clipCards = document.querySelectorAll(".clip-card");
+  const clipsGrid = document.getElementById("clips-grid");
   const clipsEmpty = document.getElementById("clips-empty");
+  const toggleAllClipsBtn = document.getElementById("toggle-all-clips-btn");
 
-  const videoTriggers = document.querySelectorAll(".js-video-trigger");
   const videoModal = document.getElementById("video-modal");
   const modalBackdrop = document.getElementById("modal-backdrop");
   const modalClose = document.getElementById("modal-close");
@@ -29,6 +499,7 @@
   const modalDuration = document.getElementById("modal-duration");
   const modalRole = document.getElementById("modal-role");
   const modalHint = document.getElementById("modal-hint");
+  const modalExternalLink = document.getElementById("modal-external-link");
 
   const copyEmailBtn = document.getElementById("copy-email-btn");
   const socialHandleLink = document.getElementById("social-handle-link");
@@ -36,12 +507,14 @@
   const formStatus = document.getElementById("form-status");
   const toastEl = document.getElementById("toast");
 
+  let activeFilter = "all";
+  let showAllClips = false;
   let lastTriggerEl = null;
   let activeDemoController = null;
   let toastTimer = null;
 
   // --------------------------------------------------------------------------
-  // Toast Helper
+  // Toast & Clipboard Helpers
   // --------------------------------------------------------------------------
   function showToast(message) {
     if (!toastEl) return;
@@ -53,9 +526,6 @@
     }, 2600);
   }
 
-  // --------------------------------------------------------------------------
-  // Clipboard Helper (works on HTTPS & local file:// previews)
-  // --------------------------------------------------------------------------
   async function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
       await navigator.clipboard.writeText(text);
@@ -79,6 +549,27 @@
     document.body.removeChild(tempInput);
     return copied;
   }
+
+  // --------------------------------------------------------------------------
+  // Image Fallback Helper (protects against external thumbnail failures)
+  // --------------------------------------------------------------------------
+  function attachThumbnailFallbacks(scopeEl) {
+    if (!scopeEl) return;
+    scopeEl.querySelectorAll("img[data-fallback-src]").forEach((img) => {
+      img.addEventListener(
+        "error",
+        () => {
+          const fallback = img.dataset.fallbackSrc;
+          if (fallback && img.getAttribute("src") !== fallback) {
+            img.setAttribute("src", fallback);
+          }
+        },
+        { once: true }
+      );
+    });
+  }
+
+  attachThumbnailFallbacks(document);
 
   // --------------------------------------------------------------------------
   // Header Scroll & Mobile Navigation
@@ -111,56 +602,215 @@
   }
 
   // --------------------------------------------------------------------------
-  // Sample Clips Filter Logic
+  // Render Drive Clips Grid & Category Filtering
   // --------------------------------------------------------------------------
+  function getDriveViewUrl(fileId) {
+    return `https://drive.google.com/file/d/${encodeURIComponent(fileId)}/view`;
+  }
+
+  function getDriveThumbUrl(fileId) {
+    return `https://drive.google.com/thumbnail?id=${encodeURIComponent(fileId)}&sz=w720`;
+  }
+
+  function createPlaySvg() {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 20 20");
+    svg.setAttribute("width", "16");
+    svg.setAttribute("height", "16");
+    svg.setAttribute("fill", "currentColor");
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute(
+      "d",
+      "M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z"
+    );
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function buildClipCard(clip, index) {
+    const article = document.createElement("article");
+    article.className = "clip-card";
+    article.dataset.category = clip.category;
+
+    const driveUrl = getDriveViewUrl(clip.id);
+
+    const thumbBtn = document.createElement("button");
+    thumbBtn.type = "button";
+    thumbBtn.className = "clip-thumb-btn js-video-trigger";
+    thumbBtn.setAttribute("aria-label", `Preview ${clip.title}`);
+    thumbBtn.dataset.clipTitle = clip.title;
+    thumbBtn.dataset.clipCategory = clip.categoryLabel;
+    thumbBtn.dataset.clipDuration = clip.duration;
+    thumbBtn.dataset.clipAspect = clip.aspect;
+    thumbBtn.dataset.clipRole = clip.role;
+    thumbBtn.dataset.videoType = "embed";
+    thumbBtn.dataset.videoSrc = driveUrl;
+
+    const img = document.createElement("img");
+    img.src = getDriveThumbUrl(clip.id);
+    img.dataset.fallbackSrc = clip.fallbackThumb;
+    img.referrerPolicy = "no-referrer";
+    img.alt = `${clip.title} video frame`;
+    img.className = "clip-thumb";
+    img.loading = "lazy";
+    img.width = 360;
+    img.height = 640;
+
+    const badgesTop = document.createElement("div");
+    badgesTop.className = "clip-badges-top";
+
+    const catBadge = document.createElement("span");
+    catBadge.className = "badge-category";
+    catBadge.textContent = clip.categoryLabel;
+
+    const aspectBadge = document.createElement("span");
+    aspectBadge.className = "badge-aspect mono";
+    aspectBadge.textContent = clip.aspect;
+
+    badgesTop.appendChild(catBadge);
+    badgesTop.appendChild(aspectBadge);
+
+    const durBadge = document.createElement("span");
+    durBadge.className = "badge-duration mono";
+    durBadge.textContent = clip.duration;
+
+    const playPill = document.createElement("span");
+    playPill.className = "clip-play-pill";
+    playPill.setAttribute("aria-hidden", "true");
+    playPill.appendChild(createPlaySvg());
+    playPill.appendChild(document.createTextNode(" Watch"));
+
+    thumbBtn.appendChild(img);
+    thumbBtn.appendChild(badgesTop);
+    thumbBtn.appendChild(durBadge);
+    thumbBtn.appendChild(playPill);
+
+    const body = document.createElement("div");
+    body.className = "clip-body";
+
+    const metaRow = document.createElement("div");
+    metaRow.className = "clip-meta-row mono";
+    const numSpan = document.createElement("span");
+    numSpan.textContent = `CLIP ${String(index + 1).padStart(2, "0")}`;
+    const durMetaSpan = document.createElement("span");
+    durMetaSpan.textContent = `${clip.duration} • 9:16`;
+    metaRow.appendChild(numSpan);
+    metaRow.appendChild(durMetaSpan);
+
+    const titleEl = document.createElement("h3");
+    titleEl.className = "clip-title";
+    titleEl.textContent = clip.title;
+
+    const roleEl = document.createElement("p");
+    roleEl.className = "clip-role";
+    roleEl.textContent = clip.role;
+
+    const footer = document.createElement("div");
+    footer.className = "clip-footer";
+
+    const stackSpan = document.createElement("span");
+    stackSpan.className = "clip-stack mono";
+    stackSpan.textContent = clip.stack;
+
+    const watchBtn = document.createElement("button");
+    watchBtn.type = "button";
+    watchBtn.className = "clip-action-link js-video-trigger";
+    watchBtn.dataset.clipTitle = clip.title;
+    watchBtn.dataset.clipCategory = clip.categoryLabel;
+    watchBtn.dataset.clipDuration = clip.duration;
+    watchBtn.dataset.clipAspect = clip.aspect;
+    watchBtn.dataset.clipRole = clip.role;
+    watchBtn.dataset.videoType = "embed";
+    watchBtn.dataset.videoSrc = driveUrl;
+    watchBtn.textContent = "Watch Edit →";
+
+    footer.appendChild(stackSpan);
+    footer.appendChild(watchBtn);
+
+    body.appendChild(metaRow);
+    body.appendChild(titleEl);
+    body.appendChild(roleEl);
+    body.appendChild(footer);
+
+    article.appendChild(thumbBtn);
+    article.appendChild(body);
+    return article;
+  }
+
   function updateCategoryCounts() {
-    const counts = { all: clipCards.length };
-    clipCards.forEach((card) => {
-      const cat = card.dataset.category || "";
-      counts[cat] = (counts[cat] || 0) + 1;
+    const counts = { all: DRIVE_CLIPS.length };
+    DRIVE_CLIPS.forEach((clip) => {
+      counts[clip.category] = (counts[clip.category] || 0) + 1;
     });
 
     document.querySelectorAll(".filter-count").forEach((badge) => {
       const key = badge.dataset.count;
-      if (key && key in counts) {
-        badge.textContent = String(counts[key]);
-      } else {
-        badge.textContent = "0";
-      }
+      badge.textContent = key && key in counts ? String(counts[key]) : "0";
     });
   }
 
-  function applyClipFilter(category) {
-    let visibleCount = 0;
+  function renderClips() {
+    if (!clipsGrid) return;
 
-    clipCards.forEach((card) => {
-      const matches = category === "all" || card.dataset.category === category;
-      card.classList.toggle("is-filtered-out", !matches);
-      if (matches) visibleCount += 1;
+    const matching = DRIVE_CLIPS.filter(
+      (clip) => activeFilter === "all" || clip.category === activeFilter
+    );
+
+    const visibleList =
+      activeFilter === "all" && !showAllClips
+        ? matching.filter((clip) => clip.featured)
+        : matching;
+
+    clipsGrid.innerHTML = "";
+    const fragment = document.createDocumentFragment();
+    visibleList.forEach((clip, idx) => {
+      fragment.appendChild(buildClipCard(clip, idx));
     });
+    clipsGrid.appendChild(fragment);
+    attachThumbnailFallbacks(clipsGrid);
 
     if (clipsEmpty) {
-      clipsEmpty.classList.toggle("hidden", visibleCount > 0);
+      clipsEmpty.classList.toggle("hidden", visibleList.length > 0);
+    }
+
+    if (toggleAllClipsBtn) {
+      if (activeFilter !== "all") {
+        toggleAllClipsBtn.classList.add("hidden");
+      } else {
+        toggleAllClipsBtn.classList.remove("hidden");
+        const remaining = DRIVE_CLIPS.length - visibleList.length;
+        toggleAllClipsBtn.textContent = showAllClips
+          ? "Show Featured Edits Only"
+          : `Show All ${DRIVE_CLIPS.length} Drive Edits (+${remaining} more)`;
+      }
     }
 
     filterButtons.forEach((btn) => {
-      const active = btn.dataset.filter === category;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-pressed", String(active));
+      const isCurrent = btn.dataset.filter === activeFilter;
+      btn.classList.toggle("is-active", isCurrent);
+      btn.setAttribute("aria-pressed", String(isCurrent));
     });
   }
 
   updateCategoryCounts();
+  renderClips();
 
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filterValue = btn.dataset.filter || "all";
-      applyClipFilter(filterValue);
+      activeFilter = btn.dataset.filter || "all";
+      renderClips();
     });
   });
 
+  if (toggleAllClipsBtn) {
+    toggleAllClipsBtn.addEventListener("click", () => {
+      showAllClips = !showAllClips;
+      renderClips();
+    });
+  }
+
   // --------------------------------------------------------------------------
-  // URL Conversion for YouTube / Vimeo Embeds
+  // URL Conversion for YouTube / Vimeo / Google Drive Embeds
   // --------------------------------------------------------------------------
   function normalizeEmbedUrl(rawUrl) {
     if (!rawUrl) return "";
@@ -173,7 +823,6 @@
 
       const host = parsed.hostname.replace(/^www\./, "").toLowerCase();
 
-      // Standard YouTube watch, youtu.be short links, and Shorts
       if (host === "youtube.com" || host === "m.youtube.com") {
         if (parsed.pathname.startsWith("/embed/")) {
           return parsed.href;
@@ -193,11 +842,19 @@
         if (id) return `https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
       }
 
-      // Vimeo standard links
       if (host === "vimeo.com") {
         const id = parsed.pathname.split("/").filter(Boolean)[0];
         if (id && /^\d+$/.test(id)) {
           return `https://player.vimeo.com/video/${id}?autoplay=1`;
+        }
+      }
+
+      if (host === "drive.google.com") {
+        const fileMatch = parsed.pathname.match(/\/file\/d\/([^/]+)/);
+        const queryId = parsed.searchParams.get("id");
+        const fileId = (fileMatch && fileMatch[1]) || queryId;
+        if (fileId) {
+          return `https://drive.google.com/file/d/${encodeURIComponent(fileId)}/preview`;
         }
       }
 
@@ -208,7 +865,7 @@
   }
 
   // --------------------------------------------------------------------------
-  // Interactive Studio Demo Canvas Player (for [SAMPLE] placeholders)
+  // Interactive Studio Demo Canvas Player (Fallback when no embed/mp4 is set)
   // --------------------------------------------------------------------------
   function parseDurationToSeconds(label) {
     const parts = String(label || "0:35")
@@ -232,8 +889,7 @@
 
   function createDemoPlayer(container, options) {
     const durationSec = parseDurationToSeconds(options.duration);
-    const demoMode = options.demoMode || "showreel";
-    const clipTitle = options.title || "[SAMPLE] Video Preview";
+    const clipTitle = options.title || "Video Preview";
 
     const wrapper = document.createElement("div");
     wrapper.className = "demo-player";
@@ -306,158 +962,26 @@
       const beat = (timeSec * 2) % 1;
       const pulse = Math.pow(1 - beat, 2);
 
-      // Base studio background
       const grad = ctx.createLinearGradient(0, 0, width, height);
-      if (demoMode === "travel") {
-        grad.addColorStop(0, "#0b1524");
-        grad.addColorStop(0.55, "#152638");
-        grad.addColorStop(1, "#352113");
-      } else if (demoMode === "reel") {
-        grad.addColorStop(0, "#120c11");
-        grad.addColorStop(0.5, "#151926");
-        grad.addColorStop(1, "#090a0e");
-      } else if (demoMode === "vlog") {
-        grad.addColorStop(0, "#0b1018");
-        grad.addColorStop(1, "#121a28");
-      } else {
-        grad.addColorStop(0, "#090b10");
-        grad.addColorStop(0.5, "#131722");
-        grad.addColorStop(1, "#08090d");
-      }
+      grad.addColorStop(0, "#090b10");
+      grad.addColorStop(0.5, "#131722");
+      grad.addColorStop(1, "#08090d");
       ctx.fillStyle = grad;
       ctx.fillRect(0, 0, width, height);
 
-      // Ambient animated glow
-      const glowX = width * (0.5 + Math.sin(timeSec * 0.7) * 0.14);
-      const glowY = height * (0.45 + Math.cos(timeSec * 0.5) * 0.08);
-      const glow = ctx.createRadialGradient(glowX, glowY, 10, glowX, glowY, width * 0.55);
-      glow.addColorStop(0, demoMode === "vlog" ? "rgba(45, 212, 191, 0.24)" : "rgba(242, 169, 59, 0.25)");
-      glow.addColorStop(1, "rgba(0, 0, 0, 0)");
-      ctx.fillStyle = glow;
-      ctx.fillRect(0, 0, width, height);
+      ctx.strokeStyle = `rgba(242, 169, 59, ${0.3 + pulse * 0.35})`;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(width / 2, height * 0.45, Math.min(width, height) * 0.18, 0, Math.PI * 1.4);
+      ctx.stroke();
 
-      // Mode-specific visual storytelling layer
-      if (demoMode === "travel") {
-        // Color-Grade Split Sweep (RAW LOG vs Graded Teal & Amber)
-        const splitX = width * (0.18 + 0.64 * (0.5 + 0.5 * Math.sin(timeSec * 0.9)));
+      ctx.fillStyle = "#f4f5f8";
+      ctx.font = '700 16px "Outfit", sans-serif';
+      ctx.fillText(clipTitle, 36, height * 0.7);
+      ctx.fillStyle = "#a4abbd";
+      ctx.font = '500 11px "JetBrains Mono", monospace';
+      ctx.fillText("STUDIO PREVIEW // 24 FPS", 36, height * 0.7 + 20);
 
-        // Layered mountains
-        ctx.fillStyle = "#101b29";
-        ctx.beginPath();
-        ctx.moveTo(0, height * 0.72);
-        ctx.lineTo(width * 0.22, height * 0.48);
-        ctx.lineTo(width * 0.44, height * 0.62);
-        ctx.lineTo(width * 0.68, height * 0.4);
-        ctx.lineTo(width, height * 0.6);
-        ctx.lineTo(width, height);
-        ctx.lineTo(0, height);
-        ctx.closePath();
-        ctx.fill();
-
-        // Desaturated LOG left side mask
-        ctx.save();
-        ctx.beginPath();
-        ctx.rect(0, 0, splitX, height);
-        ctx.clip();
-        ctx.fillStyle = "rgba(180, 190, 200, 0.18)";
-        ctx.fillRect(0, 0, splitX, height);
-        ctx.restore();
-
-        // Wipe divider
-        ctx.strokeStyle = "#f2a93b";
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.moveTo(splitX, 36);
-        ctx.lineTo(splitX, height - 36);
-        ctx.stroke();
-
-        ctx.font = '600 11px "JetBrains Mono", monospace';
-        ctx.fillStyle = "#a4abbd";
-        ctx.fillText("RAW LOG", Math.max(20, splitX - 64), 54);
-        ctx.fillStyle = "#f2a93b";
-        ctx.fillText("COLOR GRADED", Math.min(width - 102, splitX + 12), 54);
-      } else if (demoMode === "reel") {
-        // Kinetic vertical beat cuts + dynamic caption pop
-        const captions = ["HOOK FRAME // 0.3s", "BEAT SYNC CUT", "SPEED RAMP + SFX", "RETENTION LOCK"];
-        const captionIndex = Math.floor(timeSec / 1.8) % captions.length;
-
-        ctx.strokeStyle = `rgba(242, 169, 59, ${0.22 + pulse * 0.45})`;
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.arc(width / 2, height * 0.42, 48 + pulse * 24, 0, Math.PI * 2);
-        ctx.stroke();
-
-        // Kinetic caption pill (safe rounded rect across all browsers)
-        const pillW = Math.min(width - 36, 230);
-        const pillX = (width - pillW) / 2;
-        const pillY = height * 0.64 - pulse * 5;
-        const pillH = 38;
-        const radius = 8;
-        ctx.fillStyle = "#f2a93b";
-        ctx.beginPath();
-        ctx.moveTo(pillX + radius, pillY);
-        ctx.lineTo(pillX + pillW - radius, pillY);
-        ctx.quadraticCurveTo(pillX + pillW, pillY, pillX + pillW, pillY + radius);
-        ctx.lineTo(pillX + pillW, pillY + pillH - radius);
-        ctx.quadraticCurveTo(pillX + pillW, pillY + pillH, pillX + pillW - radius, pillY + pillH);
-        ctx.lineTo(pillX + radius, pillY + pillH);
-        ctx.quadraticCurveTo(pillX, pillY + pillH, pillX, pillY + pillH - radius);
-        ctx.lineTo(pillX, pillY + radius);
-        ctx.quadraticCurveTo(pillX, pillY, pillX + radius, pillY);
-        ctx.closePath();
-        ctx.fill();
-
-        ctx.fillStyle = "#08090d";
-        ctx.font = '800 13px "Outfit", sans-serif';
-        ctx.textAlign = "center";
-        ctx.fillText(captions[captionIndex], width / 2, pillY + 24);
-        ctx.textAlign = "left";
-      } else if (demoMode === "vlog") {
-        // Talking-head frame + animated B-roll inset
-        const bRollActive = Math.floor(timeSec / 2.5) % 2 === 1;
-        ctx.strokeStyle = "rgba(45, 212, 191, 0.45)";
-        ctx.lineWidth = 1.5;
-        ctx.strokeRect(width * 0.1, height * 0.18, width * 0.52, height * 0.54);
-
-        ctx.fillStyle = bRollActive ? "rgba(242, 169, 59, 0.2)" : "rgba(45, 212, 191, 0.12)";
-        ctx.fillRect(width * 0.54, height * 0.24, width * 0.34, height * 0.34);
-        ctx.strokeStyle = "#f2a93b";
-        ctx.strokeRect(width * 0.54, height * 0.24, width * 0.34, height * 0.34);
-
-        ctx.font = '600 11px "JetBrains Mono", monospace';
-        ctx.fillStyle = "#2dd4bf";
-        ctx.fillText("A-CAM // DIALOGUE CLEANED", width * 0.12, height * 0.24);
-        ctx.fillStyle = "#f2a93b";
-        ctx.fillText(bRollActive ? "B-ROLL ACTIVE" : "B-ROLL STANDBY", width * 0.56, height * 0.31);
-      } else {
-        // Showreel & Promo kinetic grid + focal aperture
-        ctx.strokeStyle = "rgba(255, 255, 255, 0.08)";
-        ctx.lineWidth = 1;
-        ctx.strokeRect(24, 24, width - 48, height - 48);
-
-        ctx.save();
-        ctx.translate(width / 2, height * 0.45);
-        ctx.rotate(timeSec * 0.35);
-        ctx.strokeStyle = `rgba(242, 169, 59, ${0.35 + pulse * 0.35})`;
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.arc(0, 0, Math.min(width, height) * 0.18, 0, Math.PI * 1.4);
-        ctx.stroke();
-        ctx.restore();
-
-        // Lower-third motion title bar
-        const slideIn = Math.min(1, ((timeSec % 4) * 1.6));
-        ctx.fillStyle = "rgba(242, 169, 59, 0.9)";
-        ctx.fillRect(36, height * 0.68, 4, 34);
-        ctx.fillStyle = "#f4f5f8";
-        ctx.font = '700 16px "Outfit", sans-serif';
-        ctx.fillText(clipTitle, 52 + (1 - slideIn) * 18, height * 0.68 + 15);
-        ctx.fillStyle = "#a4abbd";
-        ctx.font = '500 11px "JetBrains Mono", monospace';
-        ctx.fillText("SAMPLE STUDIO PREVIEW // 24 FPS", 52, height * 0.68 + 32);
-      }
-
-      // Audio Waveform Strip along bottom of canvas
       const barCount = Math.max(18, Math.floor((width - 64) / 10));
       const barStartX = (width - barCount * 10) / 2;
       for (let i = 0; i < barCount; i += 1) {
@@ -468,7 +992,6 @@
         ctx.fillRect(barStartX + i * 10, height - 22 - barH, 5, barH);
       }
 
-      // Top HUD metadata
       ctx.font = '600 11px "JetBrains Mono", monospace';
       ctx.fillStyle = "#ef4444";
       ctx.beginPath();
@@ -476,12 +999,11 @@
       ctx.fill();
 
       ctx.fillStyle = "#f4f5f8";
-      ctx.fillText("[SAMPLE] STUDIO PLAYBACK", 38, 26);
+      ctx.fillText("STUDIO PLAYBACK", 38, 26);
 
-      const tcText = formatTimecode(timeSec);
       ctx.textAlign = "right";
       ctx.fillStyle = "#f2a93b";
-      ctx.fillText(tcText, width - 24, 26);
+      ctx.fillText(formatTimecode(timeSec), width - 24, 26);
       ctx.textAlign = "left";
 
       ctx.restore();
@@ -498,9 +1020,7 @@
 
       if (isPlaying) {
         currentTime += dt;
-        if (currentTime >= durationSec) {
-          currentTime = 0;
-        }
+        if (currentTime >= durationSec) currentTime = 0;
       }
 
       updateUiState();
@@ -535,7 +1055,7 @@
   }
 
   // --------------------------------------------------------------------------
-  // Modal Open / Close Logic
+  // Modal Open / Close Logic (Event Delegation supports dynamic + static buttons)
   // --------------------------------------------------------------------------
   function clearModalStage() {
     if (activeDemoController) {
@@ -553,14 +1073,13 @@
     lastTriggerEl = trigger;
     clearModalStage();
 
-    const title = trigger.dataset.clipTitle || "[SAMPLE] Video Preview";
+    const title = trigger.dataset.clipTitle || "Video Preview";
     const category = trigger.dataset.clipCategory || "Edit";
     const duration = trigger.dataset.clipDuration || "0:30";
     const aspect = trigger.dataset.clipAspect === "9:16" ? "9:16" : "16:9";
     const role = trigger.dataset.clipRole || "";
     const videoType = trigger.dataset.videoType || "demo";
     const videoSrc = (trigger.dataset.videoSrc || "").trim();
-    const demoMode = trigger.dataset.demoMode || "showreel";
 
     modalTitle.textContent = title;
     modalCategory.textContent = category;
@@ -568,6 +1087,11 @@
     modalDuration.textContent = duration;
     modalRole.textContent = role;
     modalStage.dataset.aspect = aspect;
+
+    if (modalExternalLink) {
+      modalExternalLink.classList.add("hidden");
+      modalExternalLink.setAttribute("href", "#");
+    }
 
     if (videoType === "embed" && videoSrc) {
       const embedUrl = normalizeEmbedUrl(videoSrc);
@@ -579,10 +1103,14 @@
           "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
         iframe.allowFullscreen = true;
         modalStage.appendChild(iframe);
-        modalHint.textContent = "Embedded stream player";
+        modalHint.textContent = "Google Drive HD stream";
+        if (modalExternalLink) {
+          modalExternalLink.href = videoSrc;
+          modalExternalLink.classList.remove("hidden");
+        }
       } else {
-        activeDemoController = createDemoPlayer(modalStage, { title, duration, demoMode });
-        modalHint.textContent = "[SAMPLE PREVIEW] Invalid embed URL — showing demo player.";
+        activeDemoController = createDemoPlayer(modalStage, { title, duration });
+        modalHint.textContent = "Interactive studio preview";
       }
     } else if (videoType === "mp4" && videoSrc) {
       const video = document.createElement("video");
@@ -594,9 +1122,8 @@
       modalStage.appendChild(video);
       modalHint.textContent = "Local MP4 playback";
     } else {
-      activeDemoController = createDemoPlayer(modalStage, { title, duration, demoMode });
-      modalHint.textContent =
-        '[SAMPLE PREVIEW] Swap data-video-type to "embed" or "mp4" in index.html.';
+      activeDemoController = createDemoPlayer(modalStage, { title, duration });
+      modalHint.textContent = "Interactive studio preview";
     }
 
     videoModal.hidden = false;
@@ -614,8 +1141,11 @@
     }
   }
 
-  videoTriggers.forEach((trigger) => {
-    trigger.addEventListener("click", () => openVideoModal(trigger));
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest(".js-video-trigger");
+    if (trigger) {
+      openVideoModal(trigger);
+    }
   });
 
   if (modalClose) {
@@ -637,7 +1167,7 @@
   });
 
   // --------------------------------------------------------------------------
-  // Direct Copy Email Button
+  // Direct Copy Email & Social Placeholder Handler
   // --------------------------------------------------------------------------
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener("click", async () => {
@@ -660,7 +1190,7 @@
     socialHandleLink.addEventListener("click", (event) => {
       if (socialHandleLink.getAttribute("href") === "#contact") {
         event.preventDefault();
-        showToast("Sample handle — replace href in index.html with your real social link.");
+        showToast("Social profile link coming soon.");
       }
     });
   }
@@ -708,7 +1238,6 @@
       const recipient = (contactForm.dataset.recipientEmail || "renz.cadua.edits@example.com").trim();
       const submitBtn = document.getElementById("form-submit-btn");
 
-      // Option 1: Static Form Endpoint (e.g. Formspree) is configured
       if (endpoint) {
         if (submitBtn) submitBtn.disabled = true;
         try {
@@ -741,7 +1270,6 @@
         return;
       }
 
-      // Option 2: Default Static Mode (no backend configured yet) -> mailto + copy brief
       const subject = `Video Edit Inquiry (${projectType}) — ${name}`;
       const formattedBrief = [
         `Name: ${name}`,
@@ -778,7 +1306,7 @@
 
       renderFormStatus(
         false,
-        `Brief prepared for ${recipient} (static template mode — connect a Formspree URL in index.html for 1-click sending).`,
+        `Your project brief for ${recipient} is ready. Open your email app to send or copy the formatted brief below.`,
         actions
       );
     });
