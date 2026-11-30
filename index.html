@@ -160,7 +160,7 @@
           </dl>
         </div>
 
-        <!-- Featured Editor Portrait & Cut Spotlight Card -->
+        <!-- Editor Spotlight Card (Profile Portrait Framed Inside NLE Editing Suite) -->
         <div class="hero-showcase">
           <div class="showreel-monitor">
             <div class="monitor-topbar mono">
@@ -168,12 +168,22 @@
                 <span class="rec-dot" aria-hidden="true"></span>
                 <span>EDITOR SPOTLIGHT</span>
               </div>
-              <span class="monitor-filename">RENZ_CADUA // PORTFOLIO</span>
-              <span class="monitor-specs">9:16 &bull; 30 FPS</span>
+              <span class="monitor-filename">RENZ_CADUA // VIDEO_EDITOR</span>
+              <span class="monitor-specs">4K &bull; 24 FPS</span>
             </div>
 
-            <div class="hero-spotlight-frames">
-              <!-- Prominent Editor Portrait (Visible Right at the Top) -->
+            <div class="hero-portrait-stage">
+              <!-- Editing Safe-Margin & Viewfinder Backdrop Guides -->
+              <div class="editing-frame-guides" aria-hidden="true">
+                <span class="guide-corner guide-tl"></span>
+                <span class="guide-corner guide-tr"></span>
+                <span class="guide-corner guide-bl"></span>
+                <span class="guide-corner guide-br"></span>
+                <span class="guide-meta guide-meta-left mono">REC.709</span>
+                <span class="guide-meta guide-meta-right mono">RAW // 4K</span>
+              </div>
+
+              <!-- Prominent Editor Profile Picture -->
               <div class="hero-portrait-panel">
                 <!-- EDIT HERE: Swap ./assets/img/Profile.jpg if you update your portrait -->
                 <img
@@ -183,42 +193,8 @@
                   width="1366"
                   height="2048"
                 />
-                <span class="hero-portrait-tag mono">RENZ CADUA // EDITOR</span>
+                <span class="hero-portrait-tag mono">RENZ CADUA // VIDEO EDITOR</span>
               </div>
-
-              <!-- Featured Vertical Reel Trigger -->
-              <button
-                type="button"
-                class="monitor-screen monitor-screen-spotlight js-video-trigger"
-                aria-label="Play featured edit Honeybalm Winter Crack AI HUD"
-                data-clip-title="Honeybalm Winter Crack AI HUD"
-                data-clip-category="AI Ads"
-                data-clip-duration="0:30"
-                data-clip-aspect="9:16"
-                data-clip-role="AI-generated hook visual, gamified HUD overlay, captions &amp; punchy SFX"
-                data-video-type="embed"
-                data-video-src="https://drive.google.com/file/d/1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC/view"
-                data-demo-mode="reel"
-              >
-                <span class="monitor-seq-tag mono" aria-hidden="true">FEATURED // 0:30</span>
-                <img
-                  src="https://drive.google.com/thumbnail?id=1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC&sz=w720"
-                  data-fallback-src="./assets/thumb-showreel.svg"
-                  referrerpolicy="no-referrer"
-                  alt="Featured edit preview frame: Honeybalm Winter Crack AI HUD"
-                  class="monitor-thumb"
-                  width="360"
-                  height="640"
-                />
-                <div class="monitor-overlay">
-                  <span class="play-ring" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-                      <path d="M8 5.5v13l11-6.5-11-6.5Z" />
-                    </svg>
-                  </span>
-                  <span class="play-label mono">PLAY CUT</span>
-                </div>
-              </button>
             </div>
 
             <!-- Studio NLE mini timeline decoration -->
@@ -233,22 +209,22 @@
                 <div class="track-row">
                   <span class="track-label mono">V2</span>
                   <div class="track-blocks">
-                    <span class="t-block t-amber" style="left: 4%; width: 28%;">HUD &amp; Titles</span>
-                    <span class="t-block t-teal" style="left: 44%; width: 34%;">Captions</span>
+                    <span class="t-block t-amber" style="left: 4%; width: 32%;">Motion &amp; Titles</span>
+                    <span class="t-block t-teal" style="left: 44%; width: 36%;">Kinetic Captions</span>
                   </div>
                 </div>
                 <div class="track-row">
                   <span class="track-label mono">V1</span>
                   <div class="track-blocks">
-                    <span class="t-block t-slate" style="left: 0%; width: 30%;">AI Hook</span>
-                    <span class="t-block t-slate" style="left: 32%; width: 42%;">Product Demo</span>
-                    <span class="t-block t-slate" style="left: 76%; width: 24%;">CTA</span>
+                    <span class="t-block t-slate" style="left: 0%; width: 30%;">Hook Pacing</span>
+                    <span class="t-block t-slate" style="left: 32%; width: 42%;">Color Graded</span>
+                    <span class="t-block t-slate" style="left: 76%; width: 24%;">Story Cut</span>
                   </div>
                 </div>
                 <div class="track-row">
                   <span class="track-label mono">A1</span>
                   <div class="track-blocks">
-                    <span class="t-block t-rose" style="left: 0%; width: 99%;">VO Cleanup &amp; Beat-Synced SFX</span>
+                    <span class="t-block t-rose" style="left: 0%; width: 99%;">Vocal Cleanup &amp; Beat-Synced SFX (-14 LUFS)</span>
                   </div>
                 </div>
                 <div class="timeline-playhead"></div>
@@ -345,9 +321,43 @@
           </div>
         </div>
 
-        <!-- Continuous Looping Carousel Viewport (Rendered cleanly by script.js) -->
-        <div class="clips-carousel-viewport" id="clips-carousel-viewport">
-          <div class="clips-carousel-track" id="clips-carousel-track"></div>
+        <!-- 3D Coverflow Continuous Carousel Stage (Rendered cleanly by script.js) -->
+        <div class="clips-carousel-viewport coverflow-stage" id="clips-carousel-viewport">
+          <div class="coverflow-floor-glow" aria-hidden="true"></div>
+          <div class="clips-carousel-track coverflow-track" id="clips-carousel-track"></div>
+        </div>
+
+        <!-- Active Center Clip Spotlight Bar -->
+        <div class="coverflow-active-bar" id="coverflow-active-bar">
+          <div class="coverflow-active-info">
+            <div class="coverflow-active-meta mono">
+              <span class="badge-category" id="coverflow-active-category">AI Ads</span>
+              <span class="badge-aspect" id="coverflow-active-duration">0:30</span>
+            </div>
+            <h3 class="coverflow-active-title" id="coverflow-active-title">
+              Honeybalm Winter Crack AI HUD
+            </h3>
+            <p class="coverflow-active-role" id="coverflow-active-role">
+              Stylized AI hook with gamified health-bar HUD &amp; punchy SFX
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary js-video-trigger"
+            id="coverflow-active-watch"
+            data-clip-title="Honeybalm Winter Crack AI HUD"
+            data-clip-category="AI Ads"
+            data-clip-duration="0:30"
+            data-clip-aspect="9:16"
+            data-clip-role="Stylized AI hook with gamified health-bar HUD &amp; punchy SFX"
+            data-video-type="embed"
+            data-video-src="https://drive.google.com/file/d/1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC/view"
+          >
+            <svg class="btn-icon" viewBox="0 0 20 20" width="17" height="17" fill="currentColor" aria-hidden="true">
+              <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
+            </svg>
+            <span>Watch Active Cut</span>
+          </button>
         </div>
 
         <!-- Optional Static Grid Container (toggled via Grid View button) -->
