@@ -485,9 +485,16 @@
   const navLinks = primaryNav ? primaryNav.querySelectorAll("a") : [];
 
   const filterButtons = document.querySelectorAll(".filter-btn");
+  const carouselControlsBar = document.getElementById("carousel-controls-bar");
+  const carouselStatusText = document.getElementById("carousel-status-text");
+  const carouselPrevBtn = document.getElementById("carousel-prev-btn");
+  const carouselPauseBtn = document.getElementById("carousel-pause-btn");
+  const carouselNextBtn = document.getElementById("carousel-next-btn");
+  const toggleViewModeBtn = document.getElementById("toggle-view-mode-btn");
+  const clipsCarouselViewport = document.getElementById("clips-carousel-viewport");
+  const clipsCarouselTrack = document.getElementById("clips-carousel-track");
   const clipsGrid = document.getElementById("clips-grid");
   const clipsEmpty = document.getElementById("clips-empty");
-  const toggleAllClipsBtn = document.getElementById("toggle-all-clips-btn");
 
   const videoModal = document.getElementById("video-modal");
   const modalBackdrop = document.getElementById("modal-backdrop");
@@ -507,8 +514,24 @@
   const formStatus = document.getElementById("form-status");
   const toastEl = document.getElementById("toast");
 
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   let activeFilter = "all";
-  let showAllClips = false;
+  let viewMode = "carousel"; // "carousel" | "grid"
+  let userPausedCarousel = prefersReducedMotion;
+  let hoverPausedCarousel = false;
+  let focusPausedCarousel = false;
+  let isDraggingCarousel = false;
+  let suppressCarouselClickUntil = 0;
+  let carouselOffset = 0;
+  let pendingNudgePx = 0;
+  let loopSpan = 0;
+  let cardStride = 276;
+  let halfBStartEl = null;
+  let carouselLastTs = performance.now();
+  let carouselRafId = null;
+
   let lastTriggerEl = null;
   let activeDemoController = null;
   let toastTimer = null;
@@ -749,40 +772,151 @@
     });
   }
 
-  function renderClips() {
-    if (!clipsGrid) return;
+  function measureCarouselLoop() {
+    if (!clipsCarouselTrack || !halfBStartEl) {
+      loopSpan = 0;
+      return;
+    }
+    loopSpan = halfBStartEl.offsetLeft;
+    const firstCard = clipsCarouselTrack.firstElementChild;
+    if (firstCard) {
+      const style = window.getComputedStyle(clipsCarouselTrack);
+      const gap = parseFloat(style.columnGap || style.gap || "19.2") || 19.2;
+      cardStride = firstCard.getBoundingClientRect().width + gap;
+    }
+  }
 
+  function applyCarouselTransform() {
+    if (!clipsCarouselTrack) return;
+    if (loopSpan > 0) {
+      carouselOffset = ((carouselOffset % loopSpan) + loopSpan) % loopSpan;
+    } else {
+      carouselOffset = 0;
+    }
+    clipsCarouselTrack.style.transform = `translate3d(${-carouselOffset.toFixed(2)}px, 0, 0)`;
+  }
+
+  function updateCarouselStatusUi() {
+    const statusBox = carouselStatusText ? carouselStatusText.parentElement : null;
+    const isEffectivelyPaused = userPausedCarousel || viewMode !== "carousel";
+
+    if (statusBox) {
+      statusBox.classList.toggle("is-paused", isEffectivelyPaused);
+    }
+
+    if (carouselPauseBtn) {
+      carouselPauseBtn.textContent = userPausedCarousel ? "Play" : "Pause";
+      carouselPauseBtn.setAttribute("aria-pressed", String(userPausedCarousel));
+      carouselPauseBtn.classList.toggle("hidden", viewMode !== "carousel");
+    }
+
+    if (carouselPrevBtn) carouselPrevBtn.classList.toggle("hidden", viewMode !== "carousel");
+    if (carouselNextBtn) carouselNextBtn.classList.toggle("hidden", viewMode !== "carousel");
+
+    if (toggleViewModeBtn) {
+      const isGrid = viewMode === "grid";
+      toggleViewModeBtn.textContent = isGrid ? "Carousel View" : "Grid View";
+      toggleViewModeBtn.setAttribute("aria-pressed", String(isGrid));
+    }
+  }
+
+  function runCarouselTick(now) {
+    const dt = Math.min(0.05, Math.max(0, (now - carouselLastTs) / 1000));
+    carouselLastTs = now;
+
+    if (viewMode === "carousel" && loopSpan > 0) {
+      const modalOpen = videoModal && !videoModal.hidden;
+      const autoMove =
+        !userPausedCarousel &&
+        !hoverPausedCarousel &&
+        !focusPausedCarousel &&
+        !isDraggingCarousel &&
+        !modalOpen;
+
+      if (autoMove) {
+        carouselOffset += 52 * dt;
+      }
+
+      if (Math.abs(pendingNudgePx) > 0.25) {
+        const nudgeStep = pendingNudgePx * Math.min(1, dt * 11);
+        pendingNudgePx -= nudgeStep;
+        carouselOffset += nudgeStep;
+      } else if (pendingNudgePx !== 0) {
+        carouselOffset += pendingNudgePx;
+        pendingNudgePx = 0;
+      }
+
+      applyCarouselTransform();
+    }
+
+    carouselRafId = window.requestAnimationFrame(runCarouselTick);
+  }
+
+  function renderClips() {
     const matching = DRIVE_CLIPS.filter(
       (clip) => activeFilter === "all" || clip.category === activeFilter
     );
 
-    const visibleList =
-      activeFilter === "all" && !showAllClips
-        ? matching.filter((clip) => clip.featured)
-        : matching;
-
-    clipsGrid.innerHTML = "";
-    const fragment = document.createDocumentFragment();
-    visibleList.forEach((clip, idx) => {
-      fragment.appendChild(buildClipCard(clip, idx));
-    });
-    clipsGrid.appendChild(fragment);
-    attachThumbnailFallbacks(clipsGrid);
-
     if (clipsEmpty) {
-      clipsEmpty.classList.toggle("hidden", visibleList.length > 0);
+      clipsEmpty.classList.toggle("hidden", matching.length > 0);
     }
 
-    if (toggleAllClipsBtn) {
-      if (activeFilter !== "all") {
-        toggleAllClipsBtn.classList.add("hidden");
-      } else {
-        toggleAllClipsBtn.classList.remove("hidden");
-        const remaining = DRIVE_CLIPS.length - visibleList.length;
-        toggleAllClipsBtn.textContent = showAllClips
-          ? "Show Featured Edits Only"
-          : `Show All ${DRIVE_CLIPS.length} Drive Edits (+${remaining} more)`;
+    if (carouselStatusText) {
+      const label = viewMode === "carousel" ? "CONTINUOUS LOOP" : "GRID VIEW";
+      carouselStatusText.textContent = `${label} // ${matching.length} ${
+        matching.length === 1 ? "EDIT" : "EDITS"
+      }`;
+    }
+
+    if (viewMode === "carousel" && clipsCarouselViewport && clipsCarouselTrack) {
+      clipsCarouselViewport.classList.remove("hidden");
+      if (clipsGrid) clipsGrid.classList.add("hidden");
+
+      clipsCarouselTrack.innerHTML = "";
+      halfBStartEl = null;
+      carouselOffset = 0;
+      pendingNudgePx = 0;
+
+      if (matching.length > 0) {
+        const repeatPerHalf = Math.max(1, Math.ceil(6 / matching.length));
+        const halfClips = [];
+        for (let r = 0; r < repeatPerHalf; r += 1) {
+          matching.forEach((clip) => halfClips.push(clip));
+        }
+
+        const fragment = document.createDocumentFragment();
+        halfClips.forEach((clip, idx) => {
+          fragment.appendChild(buildClipCard(clip, idx % matching.length));
+        });
+
+        halfClips.forEach((clip, idx) => {
+          const cloneCard = buildClipCard(clip, idx % matching.length);
+          cloneCard.setAttribute("aria-hidden", "true");
+          cloneCard.querySelectorAll("button, a").forEach((el) => {
+            el.tabIndex = -1;
+          });
+          if (idx === 0) halfBStartEl = cloneCard;
+          fragment.appendChild(cloneCard);
+        });
+
+        clipsCarouselTrack.appendChild(fragment);
+        attachThumbnailFallbacks(clipsCarouselTrack);
+        window.requestAnimationFrame(() => {
+          measureCarouselLoop();
+          applyCarouselTransform();
+        });
       }
+    } else if (clipsGrid) {
+      if (clipsCarouselViewport) clipsCarouselViewport.classList.add("hidden");
+      clipsGrid.classList.remove("hidden");
+      clipsGrid.innerHTML = "";
+
+      const fragment = document.createDocumentFragment();
+      matching.forEach((clip, idx) => {
+        fragment.appendChild(buildClipCard(clip, idx));
+      });
+      clipsGrid.appendChild(fragment);
+      attachThumbnailFallbacks(clipsGrid);
     }
 
     filterButtons.forEach((btn) => {
@@ -790,10 +924,73 @@
       btn.classList.toggle("is-active", isCurrent);
       btn.setAttribute("aria-pressed", String(isCurrent));
     });
+
+    updateCarouselStatusUi();
   }
 
   updateCategoryCounts();
   renderClips();
+  carouselLastTs = performance.now();
+  carouselRafId = window.requestAnimationFrame(runCarouselTick);
+
+  window.addEventListener("resize", () => {
+    if (viewMode === "carousel") {
+      measureCarouselLoop();
+      applyCarouselTransform();
+    }
+  });
+
+  if (clipsCarouselViewport) {
+    let dragStartX = 0;
+    let dragStartOffset = 0;
+    let dragMovedPx = 0;
+
+    clipsCarouselViewport.addEventListener("pointerenter", () => {
+      hoverPausedCarousel = true;
+    });
+
+    clipsCarouselViewport.addEventListener("pointerleave", () => {
+      hoverPausedCarousel = false;
+    });
+
+    clipsCarouselViewport.addEventListener("focusin", () => {
+      focusPausedCarousel = true;
+    });
+
+    clipsCarouselViewport.addEventListener("focusout", () => {
+      focusPausedCarousel = false;
+    });
+
+    clipsCarouselViewport.addEventListener("pointerdown", (event) => {
+      if (event.button !== 0 && event.pointerType === "mouse") return;
+      isDraggingCarousel = true;
+      dragStartX = event.clientX;
+      dragStartOffset = carouselOffset;
+      dragMovedPx = 0;
+      pendingNudgePx = 0;
+      clipsCarouselViewport.classList.add("is-dragging");
+    });
+
+    window.addEventListener("pointermove", (event) => {
+      if (!isDraggingCarousel) return;
+      const deltaX = event.clientX - dragStartX;
+      dragMovedPx = Math.max(dragMovedPx, Math.abs(deltaX));
+      carouselOffset = dragStartOffset - deltaX;
+      applyCarouselTransform();
+    });
+
+    const stopDrag = () => {
+      if (!isDraggingCarousel) return;
+      isDraggingCarousel = false;
+      clipsCarouselViewport.classList.remove("is-dragging");
+      if (dragMovedPx >= 8) {
+        suppressCarouselClickUntil = performance.now() + 140;
+      }
+    };
+
+    window.addEventListener("pointerup", stopDrag);
+    window.addEventListener("pointercancel", stopDrag);
+  }
 
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -802,9 +999,28 @@
     });
   });
 
-  if (toggleAllClipsBtn) {
-    toggleAllClipsBtn.addEventListener("click", () => {
-      showAllClips = !showAllClips;
+  if (carouselPrevBtn) {
+    carouselPrevBtn.addEventListener("click", () => {
+      pendingNudgePx -= cardStride;
+    });
+  }
+
+  if (carouselNextBtn) {
+    carouselNextBtn.addEventListener("click", () => {
+      pendingNudgePx += cardStride;
+    });
+  }
+
+  if (carouselPauseBtn) {
+    carouselPauseBtn.addEventListener("click", () => {
+      userPausedCarousel = !userPausedCarousel;
+      updateCarouselStatusUi();
+    });
+  }
+
+  if (toggleViewModeBtn) {
+    toggleViewModeBtn.addEventListener("click", () => {
+      viewMode = viewMode === "carousel" ? "grid" : "carousel";
       renderClips();
     });
   }
@@ -1143,9 +1359,15 @@
 
   document.addEventListener("click", (event) => {
     const trigger = event.target.closest(".js-video-trigger");
-    if (trigger) {
-      openVideoModal(trigger);
+    if (!trigger) return;
+    if (
+      event.target.closest("#clips-carousel-viewport") &&
+      performance.now() < suppressCarouselClickUntil
+    ) {
+      event.preventDefault();
+      return;
     }
+    openVideoModal(trigger);
   });
 
   if (modalClose) {
