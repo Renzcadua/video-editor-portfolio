@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@800;900&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./style.css" />
@@ -66,170 +66,140 @@
       <!-- Navigation links -->
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#clips" class="nav-link">Showreel &amp; Clips</a></li>
-          <li><a href="#tools" class="nav-link">Services &amp; Tools</a></li>
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#clips" class="nav-link">Clips</a></li>
+          <li><a href="#tools" class="nav-link">Tools</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#contact" class="nav-cta">Contact</a></li>
+          <li class="nav-cta-mobile-item"><a href="#contact" class="nav-cta">Book an Edit &nearr;</a></li>
         </ul>
       </nav>
+
+      <a href="#contact" class="nav-cta nav-cta-desktop">Book an Edit &nearr;</a>
     </div>
   </header>
 
   <main id="main-content">
     <!-- =======================================================================
-         HERO SECTION
-         EDIT HERE: Update availability badge, headline, tagline, intro, and Showreel
+         HERO SECTION (Video Editing Poster Style with Layered Cutout)
+         EDIT HERE: Update name typography, pitch, CTAs, and quick pills
          ======================================================================= -->
-    <section class="hero section" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="status-badge">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Available for Freelance &amp; Monthly Retainers</span>
-          </div>
+    <section class="hero hero-poster" id="hero">
+      <!-- Subtle NLE Viewfinder & Multi-Track Timeline Background -->
+      <div class="hero-nle-backdrop" aria-hidden="true">
+        <div class="hero-nle-guides">
+          <span class="guide-corner guide-tl"></span>
+          <span class="guide-corner guide-tr"></span>
+          <span class="guide-corner guide-bl"></span>
+          <span class="guide-corner guide-br"></span>
+          <span class="hero-guide-label hero-guide-left mono">
+            <span class="rec-dot"></span> REC // 24 FPS
+          </span>
+          <span class="hero-guide-label hero-guide-right mono">SEQ // 4K &bull; REC.709</span>
+        </div>
 
-          <div class="hero-editor-chip">
-            <!-- EDIT HERE: Swap ./assets/img/Profile.jpg if you update your portrait -->
-            <span class="hero-avatar">
-              <img
-                src="./assets/img/Profile.jpg"
-                alt="Portrait of Renz Errol Salonga Cadua"
-                width="1366"
-                height="2048"
-              />
-            </span>
-            <p class="hero-kicker mono">Renz Errol Salonga Cadua — Video Editor</p>
+        <div class="hero-nle-floor">
+          <div class="hero-floor-ruler mono">
+            <span>00:00</span>
+            <span>00:05</span>
+            <span>00:10</span>
+            <span>00:15</span>
+            <span>00:20</span>
+            <span>00:25</span>
+            <span>00:30</span>
           </div>
+          <div class="hero-floor-tracks">
+            <div class="floor-track"><span class="floor-block fb-amber" style="left: 6%; width: 22%;"></span><span class="floor-block fb-teal" style="left: 64%; width: 24%;"></span></div>
+            <div class="floor-track"><span class="floor-block fb-slate" style="left: 2%; width: 34%;"></span><span class="floor-block fb-slate" style="left: 38%; width: 28%;"></span><span class="floor-block fb-slate" style="left: 68%; width: 28%;"></span></div>
+            <div class="floor-track"><span class="floor-block fb-rose" style="left: 1%; width: 96%;"></span></div>
+            <div class="floor-playhead"></div>
+          </div>
+        </div>
+      </div>
 
-          <h1 class="hero-title">
-            Cutting raw footage into
-            <span class="text-accent">scroll-stopping</span> stories.
+      <div class="container hero-poster-container">
+        <!-- Layered Monumental Display Typography (Behind Portrait) -->
+        <div class="hero-typography">
+          <div class="hero-hi-row">
+            <span class="hero-hi">Hi, I&apos;m</span>
+            <span class="hero-tc mono">00:00:00:00</span>
+          </div>
+          <h1 class="hero-display-name" aria-label="Renz Errol Salonga Cadua — Video Editor">
+            <span class="display-line-outline">RENZ ERROL</span>
+            <span class="display-line-solid">SALONGA CADUA</span>
           </h1>
+        </div>
 
-          <p class="hero-intro">
-            High-retention short-form ads, AI-enhanced product creatives, kinetic motion graphics,
-            and crisp talking-head VSLs. Built to stop the scroll and convert across TikTok, Reels,
-            and YouTube.
-          </p>
+        <!-- Cutout Portrait Layer (Overlaps Solid Name Line) -->
+        <div class="hero-cutout-wrap">
+          <!-- EDIT HERE: Transparent cutout PNG generated from ./assets/img/Profile.jpg -->
+          <img
+            src="./assets/img/Profile-cutout.png"
+            alt="Portrait of Renz Errol Salonga Cadua — Video Editor"
+            class="hero-cutout-img"
+            width="860"
+            height="824"
+          />
+        </div>
 
-          <div class="hero-actions">
-            <!-- =================================================================
-                 EDIT HERE (Featured Edit):
-                 Uses Google Drive File ID from your Portfolio Videos folder.
-                 ================================================================= -->
+        <!-- Bottom Overlay: Left Role/CTAs + Right Editing Pills -->
+        <div class="hero-bottom-overlay">
+          <div class="hero-role-block">
+            <h2 class="hero-role-title">Video Editor &amp; Motion Creator</h2>
+            <p class="hero-role-pitch">
+              Got raw footage?<br />
+              <strong>Let&apos;s cut it into scroll-stopping stories.</strong>
+            </p>
+            <div class="hero-actions hero-poster-actions">
+              <a href="#contact" class="btn btn-poster-light">
+                <span>Book an Edit</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a href="#clips" class="btn btn-poster-dark">
+                <span>Watch 38 Clips</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-pills-stack" aria-label="Editing highlights and quick links">
             <button
               type="button"
-              class="btn btn-primary js-video-trigger"
+              class="hero-info-pill hero-pill-trigger js-video-trigger"
               data-clip-title="Honeybalm Winter Crack AI HUD"
               data-clip-category="AI Ads"
               data-clip-duration="0:30"
               data-clip-aspect="9:16"
-              data-clip-role="AI-generated hook visual, gamified HUD overlay, captions &amp; punchy SFX"
+              data-clip-role="Stylized AI hook with gamified health-bar HUD &amp; punchy SFX"
               data-video-type="embed"
               data-video-src="https://drive.google.com/file/d/1rxmuQ3GQAyMBjxfnO2I8KYnMJEMeBKiC/view"
-              data-demo-mode="reel"
             >
-              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
-                <path d="M6.5 4.8a1 1 0 0 1 1.5-.86l8 5.2a1 1 0 0 1 0 1.72l-8 5.2a1 1 0 0 1-1.5-.86V4.8Z" />
-              </svg>
-              <span>Watch Featured Edit</span>
+              <span class="pill-ico pill-ico-amber" aria-hidden="true">&#9654;</span>
+              <span>Featured Cut (0:30)</span>
             </button>
 
-            <a href="#clips" class="btn btn-secondary">
-              <span>Browse 38 Drive Edits</span>
-              <svg class="btn-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M5 10h10M11 6l4 4-4 4" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
+            <a href="#tools" class="hero-info-pill">
+              <span class="pill-ico mono" aria-hidden="true">Pr</span>
+              <span>Premiere &amp; After Effects</span>
             </a>
-          </div>
 
-          <!-- EDIT HERE: Quick highlight stats -->
-          <dl class="hero-metrics" aria-label="Studio highlights">
-            <div class="metric-item">
-              <dt>Portfolio</dt>
-              <dd class="mono">38 Published Cuts</dd>
-            </div>
-            <div class="metric-item">
-              <dt>Specialties</dt>
-              <dd class="mono">UGC &bull; AI &bull; Motion</dd>
-            </div>
-            <div class="metric-item">
-              <dt>Primary Format</dt>
-              <dd class="mono">9:16 Vertical &bull; VSL</dd>
-            </div>
-          </dl>
-        </div>
+            <a href="#tools" class="hero-info-pill">
+              <span class="pill-ico mono" aria-hidden="true">DR</span>
+              <span>DaVinci Color Grade</span>
+            </a>
 
-        <!-- Editor Spotlight Card (Profile Portrait Framed Inside NLE Editing Suite) -->
-        <div class="hero-showcase">
-          <div class="showreel-monitor">
-            <div class="monitor-topbar mono">
-              <div class="monitor-rec">
-                <span class="rec-dot" aria-hidden="true"></span>
-                <span>EDITOR SPOTLIGHT</span>
-              </div>
-              <span class="monitor-filename">RENZ_CADUA // VIDEO_EDITOR</span>
-              <span class="monitor-specs">4K &bull; 24 FPS</span>
-            </div>
+            <a href="#clips" class="hero-info-pill">
+              <span class="pill-ico mono" aria-hidden="true">AI</span>
+              <span>UGC, AI Ads &amp; VSL</span>
+            </a>
 
-            <div class="hero-portrait-stage">
-              <!-- Editing Safe-Margin & Viewfinder Backdrop Guides -->
-              <div class="editing-frame-guides" aria-hidden="true">
-                <span class="guide-corner guide-tl"></span>
-                <span class="guide-corner guide-tr"></span>
-                <span class="guide-corner guide-bl"></span>
-                <span class="guide-corner guide-br"></span>
-                <span class="guide-meta guide-meta-left mono">REC.709</span>
-                <span class="guide-meta guide-meta-right mono">RAW // 4K</span>
-              </div>
+            <a href="#contact" class="hero-info-pill">
+              <span class="pill-ico" aria-hidden="true">&#9993;</span>
+              <span>Email Inquiry</span>
+            </a>
 
-              <!-- Prominent Editor Profile Picture -->
-              <div class="hero-portrait-panel">
-                <!-- EDIT HERE: Swap ./assets/img/Profile.jpg if you update your portrait -->
-                <img
-                  src="./assets/img/Profile.jpg"
-                  alt="Studio portrait of Renz Errol Salonga Cadua in editing chair"
-                  class="hero-portrait-img"
-                  width="1366"
-                  height="2048"
-                />
-                <span class="hero-portrait-tag mono">RENZ CADUA // VIDEO EDITOR</span>
-              </div>
-            </div>
-
-            <!-- Studio NLE mini timeline decoration -->
-            <div class="monitor-timeline" aria-hidden="true">
-              <div class="timeline-ruler mono">
-                <span>00:00</span>
-                <span>00:10</span>
-                <span>00:20</span>
-                <span>00:30</span>
-              </div>
-              <div class="timeline-tracks">
-                <div class="track-row">
-                  <span class="track-label mono">V2</span>
-                  <div class="track-blocks">
-                    <span class="t-block t-amber" style="left: 4%; width: 32%;">Motion &amp; Titles</span>
-                    <span class="t-block t-teal" style="left: 44%; width: 36%;">Kinetic Captions</span>
-                  </div>
-                </div>
-                <div class="track-row">
-                  <span class="track-label mono">V1</span>
-                  <div class="track-blocks">
-                    <span class="t-block t-slate" style="left: 0%; width: 30%;">Hook Pacing</span>
-                    <span class="t-block t-slate" style="left: 32%; width: 42%;">Color Graded</span>
-                    <span class="t-block t-slate" style="left: 76%; width: 24%;">Story Cut</span>
-                  </div>
-                </div>
-                <div class="track-row">
-                  <span class="track-label mono">A1</span>
-                  <div class="track-blocks">
-                    <span class="t-block t-rose" style="left: 0%; width: 99%;">Vocal Cleanup &amp; Beat-Synced SFX (-14 LUFS)</span>
-                  </div>
-                </div>
-                <div class="timeline-playhead"></div>
-              </div>
-            </div>
+            <a href="#clips" class="hero-info-pill">
+              <span class="pill-ico pill-ico-teal" aria-hidden="true">&#9679;</span>
+              <span>38+ Published Cuts</span>
+            </a>
           </div>
         </div>
       </div>
