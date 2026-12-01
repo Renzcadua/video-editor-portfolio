@@ -1561,7 +1561,7 @@
   }
 
   wireCopyButton(copyEmailBtn, "renzashe@gmail.com", "Select and copy the email manually.");
-  wireCopyButton(copyPhoneBtn, "+9474329207", "Select and copy the number manually.");
+  wireCopyButton(copyPhoneBtn, "+63 947 432 9207", "Select and copy the number manually.");
 
   // --------------------------------------------------------------------------
   // Static-Compatible Contact Form Handler
