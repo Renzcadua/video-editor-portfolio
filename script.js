@@ -886,9 +886,9 @@
 
   function getCoverflowSpreadPx() {
     const w = clipsCarouselViewport ? clipsCarouselViewport.clientWidth : window.innerWidth;
-    if (w < 540) return 148;
-    if (w < 840) return 188;
-    return 244;
+    if (w < 540) return 168;
+    if (w < 840) return 214;
+    return 278;
   }
 
   function updateCoverflowLayout() {
@@ -1034,7 +1034,8 @@
     if (viewMode === "carousel" && clipsCarouselViewport && clipsCarouselTrack) {
       clipsCarouselViewport.classList.remove("hidden");
       if (coverflowActiveBar) {
-        coverflowActiveBar.classList.toggle("hidden", activeClipsList.length === 0);
+        const keepHidden = coverflowActiveBar.dataset.hiddenBar === "true";
+        coverflowActiveBar.classList.toggle("hidden", keepHidden || activeClipsList.length === 0);
       }
       if (clipsGrid) clipsGrid.classList.add("hidden");
 

@@ -968,10 +968,10 @@ code {
 }
 
 .clips-carousel-viewport {
-  --cf-card-w: 242px;
-  --cf-card-h: 410px;
+  --cf-card-w: 280px;
+  --cf-card-h: 474px;
   position: relative;
-  height: 515px;
+  height: 590px;
   overflow: hidden;
   border-radius: var(--radius-lg);
   background:
@@ -1133,8 +1133,8 @@ code {
 
 .clips-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.45rem;
 }
 
 .clip-card {
@@ -2052,13 +2052,11 @@ code {
    RESPONSIVE BREAKPOINTS
    ============================================================================ */
 
-@media (max-width: 1080px) {
-  .clips-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 960px) {
+  .clips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .about-contact-grid {
     grid-template-columns: 1fr;
   }
@@ -2093,14 +2091,10 @@ code {
 }
 
 @media (max-width: 780px) {
-  .clips-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .clips-carousel-viewport {
-    --cf-card-w: 204px;
-    --cf-card-h: 346px;
-    height: 440px;
+    --cf-card-w: 236px;
+    --cf-card-h: 400px;
+    height: 500px;
   }
 }
 
@@ -2178,9 +2172,9 @@ code {
   }
 
   .clips-carousel-viewport {
-    --cf-card-w: 176px;
-    --cf-card-h: 298px;
-    height: 384px;
+    --cf-card-w: 206px;
+    --cf-card-h: 348px;
+    height: 440px;
     -webkit-mask-image: linear-gradient(
       to right,
       transparent 0%,
