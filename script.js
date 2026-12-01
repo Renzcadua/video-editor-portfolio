@@ -20,7 +20,7 @@
       duration: "0:30",
       aspect: "9:16",
       role: "Stylized AI hook with gamified health-bar HUD & punchy SFX",
-      stack: "AI Workflow • After Effects",
+      stack: "Higgsfield • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: true,
     },
@@ -32,7 +32,7 @@
       duration: "0:54",
       aspect: "9:16",
       role: "Top-of-funnel AI/UGC dry-lips hook ad & retention pacing",
-      stack: "AI Workflow • Premiere Pro",
+      stack: "Kie AI • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: true,
     },
@@ -44,7 +44,7 @@
       duration: "0:09",
       aspect: "9:16",
       role: "AI product promo with bold kinetic popcorn stand hook",
-      stack: "AI Workflow • CapCut",
+      stack: "Higgsfield • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -56,7 +56,7 @@
       duration: "0:10",
       aspect: "9:16",
       role: "Animated popping kernels & bold flavor title reveal",
-      stack: "AI Workflow • Motion Text",
+      stack: "Kie AI • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -68,7 +68,7 @@
       duration: "0:17",
       aspect: "9:16",
       role: "Macro visual close-up hook & AI product pacing",
-      stack: "AI Workflow • Premiere Pro",
+      stack: "Higgsfield • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -80,7 +80,7 @@
       duration: "0:10",
       aspect: "9:16",
       role: "AI-generated movie-theater narrative product opener",
-      stack: "AI Workflow • Color Grade",
+      stack: "Higgsfield • Color Grade",
       fallbackThumb: "./assets/thumb-travel.svg",
       featured: false,
     },
@@ -92,7 +92,7 @@
       duration: "0:46",
       aspect: "9:16",
       role: "AI-enhanced outdoor festival presenter ad & dynamic cuts",
-      stack: "AI Workflow • CapCut",
+      stack: "Kie AI • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -104,7 +104,7 @@
       duration: "0:31",
       aspect: "9:16",
       role: "TikTok caption hook, UBR callouts & ingredient pacing",
-      stack: "Premiere Pro • Captions",
+      stack: "ChatGPT • CapCut",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -130,7 +130,7 @@
       duration: "0:07",
       aspect: "9:16",
       role: "3D product motion graphic with floating chocolate & kinetic titles",
-      stack: "After Effects • 3D Motion",
+      stack: "Higgsfield • CapCut",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: true,
     },
@@ -142,7 +142,7 @@
       duration: "0:10",
       aspect: "9:16",
       role: "Clean kinetic typography & multi-flavor rebranding animation",
-      stack: "After Effects • Typography",
+      stack: "CapCut • Motion",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: true,
     },
@@ -154,7 +154,7 @@
       duration: "0:06",
       aspect: "9:16",
       role: "Minimalist light-backdrop motion graphics & smooth easing",
-      stack: "After Effects • Motion",
+      stack: "CapCut • Motion",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -166,7 +166,7 @@
       duration: "0:07",
       aspect: "9:16",
       role: "Warm minimalist product motion & clean brand transitions",
-      stack: "After Effects • Motion",
+      stack: "CapCut • Motion",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -180,7 +180,7 @@
       duration: "2:04",
       aspect: "9:16",
       role: "Long-form vertical VSL pacing, macro openers & bold captions",
-      stack: "Premiere Pro • VSL",
+      stack: "CapCut • ChatGPT",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: true,
     },
@@ -192,7 +192,7 @@
       duration: "8:46",
       aspect: "9:16",
       role: "Long-form talking-head sports commentary with yellow caption bar",
-      stack: "Premiere Pro • Vocal Mix",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: true,
     },
@@ -204,7 +204,7 @@
       duration: "2:00",
       aspect: "9:16",
       role: "Alternative VSL hook sequence with retention captions & mix",
-      stack: "Premiere Pro • VSL",
+      stack: "CapCut • ChatGPT",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -216,7 +216,7 @@
       duration: "0:24",
       aspect: "9:16",
       role: "Talking-head creator skincare reel with top banner hook",
-      stack: "CapCut • Captions",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -228,7 +228,7 @@
       duration: "0:43",
       aspect: "9:16",
       role: "Short-form educational talking-head edit & crisp jump cuts",
-      stack: "Premiere Pro • Captions",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -240,7 +240,7 @@
       duration: "0:57",
       aspect: "9:16",
       role: "Fast-paced creator breakdown, B-roll cutaways & voice cleanup",
-      stack: "Premiere Pro • Sound Mix",
+      stack: "CapCut • Music Sync",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -252,7 +252,7 @@
       duration: "0:44",
       aspect: "9:16",
       role: "Vertical talking-head vlog cut with smooth pacing & audio",
-      stack: "Premiere Pro • Color",
+      stack: "CapCut • Color Grade",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -264,7 +264,7 @@
       duration: "9:05",
       aspect: "9:16",
       role: "Long-form talking-head sports analysis, pacing & caption bar",
-      stack: "Premiere Pro • Vocal Mix",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -278,7 +278,7 @@
       duration: "2:28",
       aspect: "9:16",
       role: "Dynamic pet-product UGC compilation with fast motion transitions",
-      stack: "Premiere Pro • Transitions",
+      stack: "CapCut • Transitions",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: true,
     },
@@ -290,7 +290,7 @@
       duration: "1:02",
       aspect: "9:16",
       role: "Hands-on product demo pacing, feature callouts & captions",
-      stack: "CapCut • Premiere Pro",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: true,
     },
@@ -302,7 +302,7 @@
       duration: "0:11",
       aspect: "9:16",
       role: "Branded purple 3-jar product showcase & kinetic title hook",
-      stack: "After Effects • Promo",
+      stack: "CapCut • Effects",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -314,7 +314,7 @@
       duration: "0:17",
       aspect: "9:16",
       role: "Aesthetic flat-lay UGC split rating comparison & overlays",
-      stack: "CapCut • Motion Text",
+      stack: "CapCut • Text Effects",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -326,7 +326,7 @@
       duration: "0:34",
       aspect: "9:16",
       role: "UGC presenter flavor rating edit with crisp retention cuts",
-      stack: "CapCut • Premiere Pro",
+      stack: "CapCut • Color Grade",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -350,7 +350,7 @@
       duration: "0:27",
       aspect: "9:16",
       role: "Macro skincare close-up opener, transitions & sound design",
-      stack: "Premiere Pro • SFX",
+      stack: "CapCut • Music Sync",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -362,7 +362,7 @@
       duration: "1:58",
       aspect: "9:16",
       role: "Story-driven pet UGC ad with smooth indoor B-roll rhythm",
-      stack: "Premiere Pro • UGC",
+      stack: "CapCut • UGC",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -374,7 +374,7 @@
       duration: "1:56",
       aspect: "9:16",
       role: "Lifestyle narrative cut pairing acoustic guitar & pet B-roll",
-      stack: "Premiere Pro • Audio Mix",
+      stack: "CapCut • Music Sync",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -386,7 +386,7 @@
       duration: "1:43",
       aspect: "9:16",
       role: "Talking-head & kitchen pet-owner UGC pacing & cleanup",
-      stack: "Premiere Pro • Captions",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-vlog.svg",
       featured: false,
     },
@@ -398,7 +398,7 @@
       duration: "2:30",
       aspect: "9:16",
       role: "Longer-form UGC pet-interaction cut & engagement hooks",
-      stack: "Premiere Pro • SFX",
+      stack: "CapCut • SFX",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -410,7 +410,7 @@
       duration: "2:03",
       aspect: "9:16",
       role: "Direct-response cat toy UGC edit with clear benefit pacing",
-      stack: "Premiere Pro • UGC",
+      stack: "CapCut • UGC",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -422,7 +422,7 @@
       duration: "0:49",
       aspect: "9:16",
       role: "Tight sub-minute product showcase & reaction B-roll cuts",
-      stack: "CapCut • Premiere Pro",
+      stack: "CapCut • Transitions",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -434,7 +434,7 @@
       duration: "1:35",
       aspect: "9:16",
       role: "Rhythm-matched product demo featuring playful reaction shots",
-      stack: "Premiere Pro • Audio",
+      stack: "CapCut • Music Sync",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -446,7 +446,7 @@
       duration: "0:48",
       aspect: "9:16",
       role: "UGC presenter pitch hook, visual demonstrations & captions",
-      stack: "CapCut • Captions",
+      stack: "CapCut • Subtitles",
       fallbackThumb: "./assets/thumb-promo.svg",
       featured: false,
     },
@@ -458,7 +458,7 @@
       duration: "0:59",
       aspect: "9:16",
       role: "Outdoor walk-and-follow lifestyle & fitness sequence",
-      stack: "Premiere Pro • Color Grade",
+      stack: "CapCut • Color Grade",
       fallbackThumb: "./assets/thumb-travel.svg",
       featured: false,
     },
@@ -470,7 +470,7 @@
       duration: "0:22",
       aspect: "9:16",
       role: "Handheld B-roll sequencing synced to crisp voice-over",
-      stack: "Premiere Pro • Voice Mix",
+      stack: "CapCut • Voice Sync",
       fallbackThumb: "./assets/thumb-reel.svg",
       featured: false,
     },
@@ -515,7 +515,7 @@
   const modalExternalLink = document.getElementById("modal-external-link");
 
   const copyEmailBtn = document.getElementById("copy-email-btn");
-  const socialHandleLink = document.getElementById("social-handle-link");
+  const copyPhoneBtn = document.getElementById("copy-phone-btn");
   const contactForm = document.getElementById("contact-form");
   const formStatus = document.getElementById("form-status");
   const toastEl = document.getElementById("toast");
@@ -1540,33 +1540,28 @@
   });
 
   // --------------------------------------------------------------------------
-  // Direct Copy Email & Social Placeholder Handler
+  // Direct Copy Email & Phone Buttons
   // --------------------------------------------------------------------------
-  if (copyEmailBtn) {
-    copyEmailBtn.addEventListener("click", async () => {
-      const email = copyEmailBtn.dataset.copy || "renz.cadua.edits@example.com";
-      const ok = await copyText(email);
+  function wireCopyButton(buttonEl, fallbackValue, failMessage) {
+    if (!buttonEl) return;
+    buttonEl.addEventListener("click", async () => {
+      const value = buttonEl.dataset.copy || fallbackValue;
+      const ok = await copyText(value);
       if (ok) {
-        const original = copyEmailBtn.textContent;
-        copyEmailBtn.textContent = "Copied!";
-        showToast(`Copied ${email}`);
+        const original = buttonEl.textContent;
+        buttonEl.textContent = "Copied!";
+        showToast(`Copied ${value}`);
         window.setTimeout(() => {
-          copyEmailBtn.textContent = original;
+          buttonEl.textContent = original;
         }, 1800);
       } else {
-        showToast("Select and copy the email manually.");
+        showToast(failMessage);
       }
     });
   }
 
-  if (socialHandleLink) {
-    socialHandleLink.addEventListener("click", (event) => {
-      if (socialHandleLink.getAttribute("href") === "#contact") {
-        event.preventDefault();
-        showToast("Social profile link coming soon.");
-      }
-    });
-  }
+  wireCopyButton(copyEmailBtn, "renzashe@gmail.com", "Select and copy the email manually.");
+  wireCopyButton(copyPhoneBtn, "+9474329207", "Select and copy the number manually.");
 
   // --------------------------------------------------------------------------
   // Static-Compatible Contact Form Handler
@@ -1608,7 +1603,7 @@
       }
 
       const endpoint = (contactForm.dataset.formEndpoint || "").trim();
-      const recipient = (contactForm.dataset.recipientEmail || "renz.cadua.edits@example.com").trim();
+      const recipient = (contactForm.dataset.recipientEmail || "renzashe@gmail.com").trim();
       const submitBtn = document.getElementById("form-submit-btn");
 
       if (endpoint) {
