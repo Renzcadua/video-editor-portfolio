@@ -467,7 +467,7 @@ code {
   padding-bottom: clamp(3.8rem, 6vw, 4.6rem);
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   background:
     radial-gradient(circle at 50% 60%, rgba(242, 169, 59, 0.13) 0%, rgba(255, 255, 255, 0.06) 28%, rgba(8, 9, 13, 0) 60%),
     linear-gradient(180deg, #090a0e 0%, #0b0d12 75%, #07080c 100%);
@@ -678,11 +678,11 @@ code {
   position: relative;
   z-index: 3;
   width: 100%;
-  margin-top: -12.5rem;
+  margin-top: -2.25rem;
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
   pointer-events: none;
 }
 
@@ -692,15 +692,41 @@ code {
 }
 
 .hero-role-block {
-  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .hero-role-title {
-  margin: 0 0 0.45rem;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
   font-family: var(--font-display);
-  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  font-size: clamp(1.05rem, 2.1vw, 1.45rem);
   font-weight: 700;
-  color: #ffffff;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #f5f6fa;
+  padding: 0.45rem 1.25rem;
+  border-radius: 999px;
+  background: rgba(8, 9, 13, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.58);
+}
+
+.hero-role-title::before,
+.hero-role-title::after {
+  content: "";
+  width: clamp(18px, 3vw, 34px);
+  height: 1.5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--accent));
+}
+
+.hero-role-title::after {
+  background: linear-gradient(90deg, var(--accent), transparent);
 }
 
 .hero-role-pitch {
@@ -2062,15 +2088,11 @@ code {
   }
 
   .hero-bottom-overlay {
-    margin-top: -0.5rem;
+    margin-top: -1.35rem;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 1.35rem;
-  }
-
-  .hero-role-block {
-    max-width: 460px;
+    gap: 1.25rem;
   }
 
   .hero-poster-actions {
@@ -2099,6 +2121,12 @@ code {
 }
 
 @media (max-width: 720px) {
+  .hero-poster {
+    min-height: clamp(490px, 66svh, 580px);
+    padding-top: 3.35rem;
+    padding-bottom: 3.75rem;
+  }
+
   .nav-cta-desktop {
     display: none;
   }
@@ -2169,6 +2197,13 @@ code {
 
   .hero-hi-row {
     margin-top: 0.65rem;
+  }
+
+  .hero-role-title {
+    font-size: 0.94rem;
+    letter-spacing: 0.18em;
+    gap: 0.65rem;
+    padding: 0.4rem 0.95rem;
   }
 
   .clips-carousel-viewport {
